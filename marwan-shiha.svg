@@ -1,0 +1,1360 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1200 2150" width="1200" height="2150" role="img"
+     aria-labelledby="monolithTitle monolithDesc">
+  <title id="monolithTitle">MARWAN IBRAHIM — Data Engineering &amp; Cloud Infrastructure Architectural Codex</title>
+  <desc id="monolithDesc">Interactive ancient-brutalist concrete, brushed steel, and mist portfolio monolith for Marwan Ibrahim (marwan-shiha), Cairo, Egypt. Includes technical stack, Basic-Dockerized-Pipeline-Tool schematic, and eight engineering works.</desc>
+
+  <defs>
+    <style type="text/css"><![CDATA[
+      .serif-roman {
+        font-family: 'Palatino Linotype', 'Palatino', 'Book Antiqua', 'Cinzel', 'Cormorant Garamond', 'Garamond', Georgia, serif;
+      }
+      .grotesque-stamp {
+        font-family: 'Helvetica Neue', 'Arial', 'Segoe UI', 'Liberation Sans', sans-serif;
+      }
+      .mono-atelier {
+        font-family: 'Cascadia Mono', 'Consolas', 'SFMono-Regular', 'Liberation Mono', 'Courier New', monospace;
+      }
+
+      /* Progressive Interactive Enhancements (Active in standalone SVG / browser / Pages) */
+      .stack-bay .bay-border {
+        transition: stroke 0.25s ease, stroke-opacity 0.25s ease;
+      }
+      .stack-bay .bay-sheen {
+        opacity: 0;
+        transition: opacity 0.28s ease;
+      }
+      .stack-bay:hover .bay-border {
+        stroke: #dce4ec;
+        stroke-opacity: 0.95;
+      }
+      .stack-bay:hover .bay-sheen {
+        opacity: 0.15;
+      }
+
+      .relic-link {
+        cursor: pointer;
+      }
+      .relic-link .relic-frame {
+        transition: stroke 0.28s ease, stroke-width 0.28s ease;
+      }
+      .relic-link:hover .relic-frame {
+        stroke: #f2f6fa;
+        stroke-width: 1.9;
+      }
+      .relic-link .stage-box {
+        transition: stroke 0.25s ease, fill 0.25s ease;
+      }
+      .relic-link:hover .stage-box {
+        stroke: #b5c0ca;
+      }
+
+      .tabula-card {
+        cursor: pointer;
+      }
+      .tabula-card .tabula-bezel {
+        transition: stroke 0.25s ease, stroke-width 0.25s ease;
+      }
+      .tabula-card .tabula-glint {
+        opacity: 0;
+        transition: opacity 0.26s ease;
+      }
+      .tabula-card .tabula-crosshair {
+        opacity: 0.24;
+        transition: opacity 0.25s ease;
+      }
+      .tabula-card:hover .tabula-bezel {
+        stroke: #e2e9f0;
+        stroke-width: 1.65;
+      }
+      .tabula-card:hover .tabula-glint {
+        opacity: 0.14;
+      }
+      .tabula-card:hover .tabula-crosshair {
+        opacity: 0.96;
+      }
+
+      .filter-key {
+        cursor: pointer;
+      }
+      .filter-key rect {
+        transition: stroke 0.2s ease, fill 0.2s ease;
+      }
+      .filter-key:hover rect {
+        stroke: #eaf0f5;
+        fill: #363d44;
+      }
+
+      .dispatch-link {
+        cursor: pointer;
+      }
+      .dispatch-link:hover text {
+        fill: #ffffff;
+        text-decoration: underline;
+      }
+
+      /* Autonomous Atmospheric & Mechanical Loops (Active in GitHub README <img> AND standalone) */
+      @keyframes mistDriftSlow {
+        0%   { transform: translateX(-34px); opacity: 0.44; }
+        50%  { transform: translateX(36px);  opacity: 0.68; }
+        100% { transform: translateX(-34px); opacity: 0.44; }
+      }
+      @keyframes mistDriftReverse {
+        0%   { transform: translateX(38px);  opacity: 0.34; }
+        50%  { transform: translateX(-36px); opacity: 0.56; }
+        100% { transform: translateX(38px);  opacity: 0.34; }
+      }
+      @keyframes heroMistGround {
+        0%   { transform: translateX(-28px); opacity: 0.18; }
+        50%  { transform: translateX(28px);  opacity: 0.32; }
+        100% { transform: translateX(-28px); opacity: 0.18; }
+      }
+      @keyframes steelGlintSweep {
+        0%   { transform: translateX(-460px); opacity: 0.0; }
+        18%  { opacity: 0.22; }
+        48%  { transform: translateX(1020px); opacity: 0.18; }
+        62%  { opacity: 0.0; }
+        100% { transform: translateX(1020px); opacity: 0.0; }
+      }
+      @keyframes conduitFlow {
+        0%   { stroke-dashoffset: 56; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes forgePulse {
+        0%, 100% { opacity: 0.48; }
+        50%      { opacity: 1.0; }
+      }
+      @keyframes bladeShimmer {
+        0%, 100% { opacity: 0.32; }
+        50%      { opacity: 0.85; }
+      }
+
+      .mist-layer-a   { animation: mistDriftSlow 21s ease-in-out infinite; }
+      .mist-layer-b   { animation: mistDriftReverse 28s ease-in-out infinite; }
+      .mist-ground    { animation: heroMistGround 25s ease-in-out infinite; }
+      .steel-sweep    { animation: steelGlintSweep 15s ease-in-out infinite; }
+      .conduit-pipe   { animation: conduitFlow 3.2s linear infinite; }
+      .forge-beacon   { animation: forgePulse 3.0s ease-in-out infinite; }
+      .blade-rune     { animation: bladeShimmer 5.2s ease-in-out infinite; }
+    ]]></style>
+
+    <!-- ================================================================== -->
+    <!-- CONCRETE, LIMESTONE, OXIDIZED PATINA & BRUSHED STEEL GRADIENTS     -->
+    <!-- ================================================================== -->
+    <linearGradient id="monolithConcrete" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#292c30"/>
+      <stop offset="35%"  stop-color="#222528"/>
+      <stop offset="72%"  stop-color="#1d2023"/>
+      <stop offset="100%" stop-color="#181a1d"/>
+    </linearGradient>
+
+    <!-- Cold Brushed Steel Tympanum (Refs: BY — WREN & SS'26) -->
+    <linearGradient id="brushedSteelHero" x1="6%" y1="0%" x2="95%" y2="88%">
+      <stop offset="0%"   stop-color="#6a7178"/>
+      <stop offset="22%"  stop-color="#8d949c"/>
+      <stop offset="48%"  stop-color="#b2b9c1"/>
+      <stop offset="68%"  stop-color="#cfd5db"/>
+      <stop offset="84%"  stop-color="#9ca3ab"/>
+      <stop offset="100%" stop-color="#61676f"/>
+    </linearGradient>
+
+    <!-- Subtle Oxidized Umber/Rust Patina Wash (Ref 688698968070334277 warm stone oxidation) -->
+    <radialGradient id="oxidePatina" cx="18%" cy="82%" r="60%">
+      <stop offset="0%"   stop-color="#7c685b" stop-opacity="0.22"/>
+      <stop offset="50%"  stop-color="#6b5e55" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#585c60" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Secondary Brushed Steel Slab (Chamber III Pipeline Blueprint) -->
+    <linearGradient id="brushedSteelRelic" x1="0%" y1="0%" x2="100%" y2="80%">
+      <stop offset="0%"   stop-color="#616870"/>
+      <stop offset="26%"  stop-color="#888f97"/>
+      <stop offset="54%"  stop-color="#abb2ba"/>
+      <stop offset="78%"  stop-color="#8d949c"/>
+      <stop offset="100%" stop-color="#585e66"/>
+    </linearGradient>
+
+    <!-- Overhead Curved Specular Band (BY — WREN / SS'26 studio reflection) -->
+    <linearGradient id="overheadArcLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="24%"  stop-color="#f7f9fb" stop-opacity="0.48"/>
+      <stop offset="54%"  stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="82%"  stop-color="#f4f7fa" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <!-- Diagonal Sweeping Light Glint -->
+    <linearGradient id="glintBeam" x1="0%" y1="0%" x2="100%" y2="20%">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="48%"  stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="56%"  stop-color="#eef4f8" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Stamped Recessed Metal Letter Fill -->
+    <linearGradient id="stampedCore" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#383e44"/>
+      <stop offset="48%"  stop-color="#555d65"/>
+      <stop offset="100%" stop-color="#40474e"/>
+    </linearGradient>
+
+    <!-- E. CLEO Pale Weathered Limestone Dossier Plate (Ref 974888650619241703) -->
+    <linearGradient id="limestoneDossier" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#e3e4e2"/>
+      <stop offset="55%"  stop-color="#d5d8d5"/>
+      <stop offset="100%" stop-color="#c6c9c6"/>
+    </linearGradient>
+
+    <!-- Carved Ash-Basalt Concrete Tablet Face -->
+    <linearGradient id="concreteTablet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#2f3439"/>
+      <stop offset="50%"  stop-color="#272b2f"/>
+      <stop offset="100%" stop-color="#202428"/>
+    </linearGradient>
+
+    <!-- Active Forge Tablet Subtle Warm Iron Face -->
+    <linearGradient id="concreteTabletActive" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#343639"/>
+      <stop offset="52%"  stop-color="#2a2d30"/>
+      <stop offset="100%" stop-color="#222528"/>
+    </linearGradient>
+
+    <!-- Reliquary Mist Niche Overcast Fog Gradient (Ref 1106337464752458919) -->
+    <linearGradient id="mistAlcoveSky" x1="15%" y1="100%" x2="88%" y2="0%">
+      <stop offset="0%"   stop-color="#222729"/>
+      <stop offset="30%"  stop-color="#464e51"/>
+      <stop offset="64%"  stop-color="#8c9396"/>
+      <stop offset="86%"  stop-color="#c8cdcf"/>
+      <stop offset="100%" stop-color="#e5e8e8"/>
+    </linearGradient>
+
+    <!-- Forged Runic Sword Steel Facets (Ref 1149192029963015850) -->
+    <linearGradient id="swordBladeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#adb4bb"/>
+      <stop offset="68%"  stop-color="#dfe4e9"/>
+      <stop offset="100%" stop-color="#f7f9fb"/>
+    </linearGradient>
+    <linearGradient id="swordBladeRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%"   stop-color="#4d545b"/>
+      <stop offset="55%"  stop-color="#7b838b"/>
+      <stop offset="100%" stop-color="#9ea6ae"/>
+    </linearGradient>
+    <linearGradient id="swordCrossguard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#dce2e8"/>
+      <stop offset="45%"  stop-color="#8b939b"/>
+      <stop offset="75%"  stop-color="#474e55"/>
+      <stop offset="100%" stop-color="#b7bfc7"/>
+    </linearGradient>
+
+    <!-- Volumetric Fog Clouds -->
+    <radialGradient id="fogCloudA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#eaeeef" stop-opacity="0.76"/>
+      <stop offset="48%"  stop-color="#cfd5d8" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#aeb5b9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fogCloudB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#dfe4e7" stop-opacity="0.65"/>
+      <stop offset="55%"  stop-color="#b8bfc3" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8d9498" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- ================================================================== -->
+    <!-- PROCEDURAL CONCRETE, BRUSHED METAL & MIST FILTERS                  -->
+    <!-- ================================================================== -->
+    <filter id="concreteGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.68" numOctaves="3" seed="17" result="noise"/>
+      <feColorMatrix type="matrix" values="
+        0 0 0 0 0.54
+        0 0 0 0 0.55
+        0 0 0 0 0.56
+        0 0 0 0.088 0" in="noise" result="monoNoise"/>
+      <feComposite in="monoNoise" in2="SourceGraphic" operator="in"/>
+    </filter>
+
+    <filter id="brushedMetalGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.005 0.45" numOctaves="2" seed="9" result="streaks"/>
+      <feColorMatrix type="matrix" values="
+        0 0 0 0 0.89
+        0 0 0 0 0.91
+        0 0 0 0 0.93
+        0 0 0 0.10 0" in="streaks" result="metalStreaks"/>
+      <feComposite in="metalStreaks" in2="SourceGraphic" operator="in"/>
+    </filter>
+
+    <filter id="softSpecularBlur" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+
+    <!-- Soft Distant Tree Fog Blur (Ref 1106337464752458919 atmospheric depth) -->
+    <filter id="distantTreeBlur" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.1"/>
+    </filter>
+
+    <filter id="mistSoftBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+
+    <!-- ================================================================== -->
+    <!-- ERODED CLASSICAL BAROQUE / DAMASK BAS-RELIEF (Ref 688698968070334) -->
+    <!-- ================================================================== -->
+    <pattern id="damaskRelief" width="116" height="116" patternUnits="userSpaceOnUse">
+      <g transform="translate(-0.9,-0.9)" fill="none" stroke="#31363b" stroke-width="1.15" stroke-opacity="0.33">
+        <path d="M58,8 C66,24 82,28 86,44 C90,60 72,68 58,84 C44,68 26,60 30,44 C34,28 50,24 58,8 Z"/>
+        <path d="M58,20 C63,33 75,37 75,48 C75,58 65,63 58,73 C51,63 41,58 41,48 C41,37 53,33 58,20 Z"/>
+        <path d="M58,31 C61,39 67,42 67,48 C67,54 61,57 58,63 C55,57 49,54 49,48 C49,42 55,39 58,31 Z"/>
+        <path d="M58,84 C64,94 76,98 84,109 M58,84 C52,94 40,98 32,109"/>
+        <path d="M58,92 C62,100 70,104 74,112 M58,92 C54,100 46,104 42,112"/>
+        <path d="M30,44 C15,41 9,54 18,65 C24,71 35,67 37,58 C38,53 34,49 30,51"/>
+        <path d="M86,44 C101,41 107,54 98,65 C92,71 81,67 79,58 C78,53 82,49 86,51"/>
+        <circle cx="58" cy="48" r="3.6"/>
+        <path d="M0,0 C12,8 16,20 9,30 M116,0 C104,8 100,20 107,30 M0,116 C12,108 16,96 9,86 M116,116 C104,108 100,96 107,86"/>
+      </g>
+      <g transform="translate(0.95,0.95)" fill="none" stroke="#f2f6fa" stroke-width="1.1" stroke-opacity="0.35">
+        <path d="M58,8 C66,24 82,28 86,44 C90,60 72,68 58,84 C44,68 26,60 30,44 C34,28 50,24 58,8 Z"/>
+        <path d="M58,20 C63,33 75,37 75,48 C75,58 65,63 58,73 C51,63 41,58 41,48 C41,37 53,33 58,20 Z"/>
+        <path d="M58,31 C61,39 67,42 67,48 C67,54 61,57 58,63 C55,57 49,54 49,48 C49,42 55,39 58,31 Z"/>
+        <path d="M58,84 C64,94 76,98 84,109 M58,84 C52,94 40,98 32,109"/>
+        <path d="M58,92 C62,100 70,104 74,112 M58,92 C54,100 46,104 42,112"/>
+        <path d="M30,44 C15,41 9,54 18,65 C24,71 35,67 37,58 C38,53 34,49 30,51"/>
+        <path d="M86,44 C101,41 107,54 98,65 C92,71 81,67 79,58 C78,53 82,49 86,51"/>
+        <circle cx="58" cy="48" r="3.6"/>
+        <path d="M0,0 C12,8 16,20 9,30 M116,0 C104,8 100,20 107,30 M0,116 C12,108 16,96 9,86 M116,116 C104,108 100,96 107,86"/>
+      </g>
+    </pattern>
+
+    <radialGradient id="erosionFadeLeft" cx="10%" cy="20%" r="48%">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="55%"  stop-color="#ffffff" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="erosionFadeRight" cx="76%" cy="85%" r="45%">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="0.90"/>
+      <stop offset="55%"  stop-color="#ffffff" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="erodedPlasterMask">
+      <rect x="34" y="32" width="1132" height="462" fill="url(#erosionFadeLeft)"/>
+      <rect x="34" y="32" width="1132" height="462" fill="url(#erosionFadeRight)"/>
+    </mask>
+
+    <clipPath id="heroClip">
+      <rect x="34" y="32" width="1132" height="462" rx="2"/>
+    </clipPath>
+    <clipPath id="alcoveClip">
+      <rect x="876" y="56" width="264" height="414" rx="1"/>
+    </clipPath>
+    <clipPath id="relicClip">
+      <rect x="34" y="862" width="1132" height="296" rx="2"/>
+    </clipPath>
+  </defs>
+
+  <!-- ==================================================================== -->
+  <!-- MONOLITH OUTER PLINTH & CAST-CONCRETE STRUCTURAL BED                 -->
+  <!-- ==================================================================== -->
+  <rect x="0" y="0" width="1200" height="2150" fill="#131518"/>
+  <rect x="12" y="12" width="1176" height="2126" fill="url(#monolithConcrete)" stroke="#3a4046" stroke-width="1.2"/>
+  <rect x="12" y="12" width="1176" height="2126" fill="#ffffff" filter="url(#concreteGrain)" pointer-events="none"/>
+  <rect x="18" y="18" width="1164" height="2114" fill="none" stroke="#0c0e10" stroke-width="1.5"/>  <g class="entablature-seam" pointer-events="none">
+    <line x1="18" y1="503" x2="1182" y2="503" stroke="#0b0d0f" stroke-width="3.2"/>
+    <line x1="18" y1="505"        x2="1182" y2="505"        stroke="#4a525a" stroke-width="0.85" stroke-opacity="0.62"/>
+    <line x1="34" y1="507" x2="1166" y2="507" stroke="#121518" stroke-width="1"/>
+  </g>  <g class="entablature-seam" pointer-events="none">
+    <line x1="18" y1="849" x2="1182" y2="849" stroke="#0b0d0f" stroke-width="3.2"/>
+    <line x1="18" y1="851"        x2="1182" y2="851"        stroke="#4a525a" stroke-width="0.85" stroke-opacity="0.62"/>
+    <line x1="34" y1="853" x2="1166" y2="853" stroke="#121518" stroke-width="1"/>
+  </g>  <g class="entablature-seam" pointer-events="none">
+    <line x1="18" y1="1167" x2="1182" y2="1167" stroke="#0b0d0f" stroke-width="3.2"/>
+    <line x1="18" y1="1169"        x2="1182" y2="1169"        stroke="#4a525a" stroke-width="0.85" stroke-opacity="0.62"/>
+    <line x1="34" y1="1171" x2="1166" y2="1171" stroke="#121518" stroke-width="1"/>
+  </g>  <g class="entablature-seam" pointer-events="none">
+    <line x1="18" y1="2034" x2="1182" y2="2034" stroke="#0b0d0f" stroke-width="3.2"/>
+    <line x1="18" y1="2036"        x2="1182" y2="2036"        stroke="#4a525a" stroke-width="0.85" stroke-opacity="0.62"/>
+    <line x1="34" y1="2038" x2="1166" y2="2038" stroke="#121518" stroke-width="1"/>
+  </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="25" cy="30.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="25" cy="30" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="25" cy="30" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="1175" cy="30.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="1175" cy="30" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="1175" cy="30" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="25" cy="265.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="25" cy="265" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="25" cy="265" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="1175" cy="265.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="1175" cy="265" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="1175" cy="265" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="25" cy="505.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="25" cy="505" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="25" cy="505" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="1175" cy="505.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="1175" cy="505" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="1175" cy="505" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="25" cy="678.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="25" cy="678" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="25" cy="678" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="1175" cy="678.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="1175" cy="678" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="1175" cy="678" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="25" cy="851.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="25" cy="851" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="25" cy="851" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="1175" cy="851.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="1175" cy="851" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="1175" cy="851" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="25" cy="1010.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="25" cy="1010" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="25" cy="1010" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="1175" cy="1010.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="1175" cy="1010" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="1175" cy="1010" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="25" cy="1169.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="25" cy="1169" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="25" cy="1169" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="1175" cy="1169.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="1175" cy="1169" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="1175" cy="1169" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="25" cy="1385.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="25" cy="1385" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="25" cy="1385" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="1175" cy="1385.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="1175" cy="1385" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="1175" cy="1385" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="25" cy="1600.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="25" cy="1600" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="25" cy="1600" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="1175" cy="1600.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="1175" cy="1600" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="1175" cy="1600" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="25" cy="1818.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="25" cy="1818" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="25" cy="1818" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="1175" cy="1818.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="1175" cy="1818" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="1175" cy="1818" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="25" cy="2036.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="25" cy="2036" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="25" cy="2036" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="1175" cy="2036.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="1175" cy="2036" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="1175" cy="2036" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="25" cy="2120.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="25" cy="2120" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="25" cy="2120" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>      <g class="tie-hole" pointer-events="none">
+        <circle cx="1175" cy="2120.85" r="4.2" fill="#9aa1a8" fill-opacity="0.24"/>
+        <circle cx="1175" cy="2120" r="4.2" fill="#181b1e" stroke="#0c0e10" stroke-width="0.9"/>
+        <circle cx="1175" cy="2120" r="1.85" fill="#0b0d0f" stroke="#3f464d" stroke-width="0.55"/>
+      </g>
+  <!-- ==================================================================== -->
+  <!-- CHAMBER I: BRUSHED-STEEL TYMPANUM, ARCHIVAL DOSSIER & RUNIC ALCOVE   -->
+  <!-- ==================================================================== -->
+  <g id="chamber-hero">
+    <rect x="32" y="30" width="1136" height="466" fill="#0d0f11"/>
+
+    <g clip-path="url(#heroClip)">
+      <!-- Cold Brushed Steel & Weathered Silver Plaster -->
+      <rect x="34" y="32" width="1132" height="462" fill="url(#brushedSteelHero)"/>
+      <rect x="34" y="32" width="1132" height="462" fill="url(#oxidePatina)"/>
+      <rect x="34" y="32" width="1132" height="462" fill="#ffffff" filter="url(#brushedMetalGrain)"/>
+      <rect x="34" y="32" width="1132" height="462" fill="#ffffff" filter="url(#concreteGrain)" opacity="0.55"/>
+
+      <!-- Eroded Classical Damask Bas-Relief emerging through silvered concrete (Ref 688698) -->
+      <rect x="34" y="32" width="1132" height="462" fill="url(#damaskRelief)" mask="url(#erodedPlasterMask)"/>
+
+      <!-- Subtle Weathered Hairline Stone Fractures -->
+      <g fill="none" stroke="#363b40" stroke-width="0.65" stroke-opacity="0.32">
+        <path d="M 48,32 L 55,62 L 51,89 L 61,114"/>
+        <path d="M 792,494 L 785,468 L 791,449"/>
+      </g>
+
+      <!-- Overhead Curved Specular Light Band (BY — WREN / SS'26 sheet-metal studio reflection) -->
+      <path d="M 15,47 Q 455,83 885,45 L 885,61 Q 455,99 15,61 Z" fill="url(#overheadArcLight)" filter="url(#softSpecularBlur)"/>
+
+      <!-- Slow Autonomous Specular Glint Across Steel -->
+      <polygon class="steel-sweep" points="-140,32 -30,32 165,494 55,494" fill="url(#glintBeam)" pointer-events="none"/>
+
+      <!-- Subtle Ground Mist Tendril Drifting Across Lower Steel Threshold -->
+      <g class="mist-ground" filter="url(#mistSoftBlur)" pointer-events="none">
+        <ellipse cx="460" cy="486" rx="390" ry="32" fill="url(#fogCloudA)"/>
+      </g>
+
+      <!-- Architectural Registration Lines -->
+      <g stroke="#363c42" stroke-opacity="0.28" stroke-width="0.7">
+        <line x1="64" y1="84"  x2="852" y2="84"/>
+        <line x1="64" y1="474" x2="852" y2="474"/>
+        <line x1="64" y1="52"  x2="64"  y2="478"/>
+      </g>
+      <g stroke="#ebf0f5" stroke-opacity="0.26" stroke-width="0.7">
+        <line x1="64" y1="85" x2="852" y2="85"/>
+      </g>
+    </g>
+
+    <!-- Chamfered Steel Perimeter Rule -->
+    <rect x="34" y="32" width="1132" height="462" fill="none" stroke="#d6dde3" stroke-width="1" stroke-opacity="0.55"/>
+    <rect x="35" y="33" width="1130" height="460" fill="none" stroke="#202428" stroke-width="1.2"/>
+
+    <!-- Top Archival Micro-Header -->
+    <text x="76" y="72" class="mono-atelier" font-size="10.5" letter-spacing="2.6" fill="#20252a" font-weight="700">CODEX ARCHITECTURA  //  I · INSCRIPTION</text>
+    <text x="846" y="72" class="mono-atelier" font-size="10.5" letter-spacing="2.0" fill="#24292e" font-weight="600" text-anchor="end">CAIRO, EGYPT  ·  30.0444°N  31.2357°E</text>      <g class="stamped-type" aria-label="MARWAN IBRAHIM">
+        <text x="77" y="144.24" font-family="'Palatino Linotype', 'Palatino', 'Book Antiqua', 'Cinzel', Georgia, serif" font-size="48" font-weight="600" letter-spacing="9.5" text-anchor="start" fill="#f2f6fa" fill-opacity="0.76" pointer-events="none">MARWAN IBRAHIM</text>
+        <text x="75" y="141.88" font-family="'Palatino Linotype', 'Palatino', 'Book Antiqua', 'Cinzel', Georgia, serif" font-size="48" font-weight="600" letter-spacing="9.5" text-anchor="start" fill="#16191d" fill-opacity="0.88" pointer-events="none">MARWAN IBRAHIM</text>
+        <text x="76" y="143" font-family="'Palatino Linotype', 'Palatino', 'Book Antiqua', 'Cinzel', Georgia, serif" font-size="48" font-weight="600" letter-spacing="9.5" text-anchor="start" fill="url(#stampedCore)" stroke="#23282e" stroke-width="0.35">MARWAN IBRAHIM</text>
+      </g>    <!-- Forged Steel Fuller & Central Diamond Escutcheon Divider -->
+    <g transform="translate(76, 163)">
+      <line x1="0" y1="0" x2="342" y2="0" stroke="#22272c" stroke-width="1.35"/>
+      <line x1="0" y1="1.1" x2="342" y2="1.1" stroke="#f0f4f8" stroke-width="0.85" stroke-opacity="0.68"/>
+      <polygon points="356,-5.5 366,0 356,5.5 346,0" fill="#383e45" stroke="#eef3f7" stroke-width="0.85"/>
+      <polygon points="356,-2.2 360,0 356,2.2 352,0" fill="#dce3ea"/>
+      <line x1="370" y1="0" x2="770" y2="0" stroke="#22272c" stroke-width="1.35"/>
+      <line x1="370" y1="1.1" x2="770" y2="1.1" stroke="#f0f4f8" stroke-width="0.85" stroke-opacity="0.68"/>
+    </g>      <g class="stamped-type" aria-label="DATA ENGINEERING  ·  CLOUD INFRASTRUCTURE  ·  STREAMING">
+        <text x="76.7" y="196.86" font-family="'Helvetica Neue', 'Arial', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" letter-spacing="3" text-anchor="start" fill="#f2f6fa" fill-opacity="0.68" pointer-events="none">DATA ENGINEERING  ·  CLOUD INFRASTRUCTURE  ·  STREAMING</text>
+        <text x="75.3" y="195.22" font-family="'Helvetica Neue', 'Arial', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" letter-spacing="3" text-anchor="start" fill="#16191d" fill-opacity="0.88" pointer-events="none">DATA ENGINEERING  ·  CLOUD INFRASTRUCTURE  ·  STREAMING</text>
+        <text x="76" y="196" font-family="'Helvetica Neue', 'Arial', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" letter-spacing="3" text-anchor="start" fill="url(#stampedCore)" stroke="#23282e" stroke-width="0.35">DATA ENGINEERING  ·  CLOUD INFRASTRUCTURE  ·  STREAMING</text>
+      </g>
+    <!-- ================================================================== -->
+    <!-- E. CLEO ARCHIVAL SPECIFICATION DOSSIER PLATE (Ref 974888650619241) -->
+    <!-- ================================================================== -->
+    <g id="ecleo-dossier" transform="translate(76, 220)">
+      <rect x="-2" y="-2" width="774" height="244" fill="#23282d" fill-opacity="0.58"/>
+      <rect x="0" y="0" width="770" height="240" fill="url(#limestoneDossier)" stroke="#3c4146" stroke-width="1.15"/>
+      <rect x="0" y="0" width="770" height="240" fill="#ffffff" filter="url(#concreteGrain)" opacity="0.45"/>
+      <rect x="6" y="6" width="758" height="228" fill="none" stroke="#9ca2a0" stroke-width="0.75"/>
+
+      <!-- Archival Header Stamp -->
+      <text x="140" y="34" class="mono-atelier" font-size="12.5" font-weight="700" letter-spacing="3.2" fill="#16191b">M. SHIHA  //  ATELIER SPECIFICATION</text>
+      <text x="742" y="34" class="mono-atelier" font-size="10.2" letter-spacing="2.2" fill="#484e53" font-weight="600" text-anchor="end">ID  01 — MMXXVI</text>
+      <line x1="24" y1="45" x2="746" y2="45" stroke="#8e9493" stroke-width="0.75"/>
+
+      <!-- Right-Aligned Atelier Labels (Exact E. CLEO layout rhythm) -->
+      <g class="mono-atelier" font-size="10.2" letter-spacing="1.8" fill="#4b5156" text-anchor="end" font-weight="700">
+        <text x="122" y="69">HANDLE</text>
+        <text x="122" y="94">DISCIPLINE</text>
+        <text x="122" y="137">OVERVIEW</text>
+        <text x="122" y="181">LEDGER</text>
+        <text x="122" y="208">DISPATCH</text>
+      </g>
+
+      <!-- Left-Aligned Slash-Separated Specification Values -->
+      <g class="mono-atelier" font-size="11.2" letter-spacing="0.9" fill="#141719" font-weight="600">
+        <text x="140" y="69">MARWAN-SHIHA   /   CAIRO, EGYPT   /</text>
+
+        <text x="140" y="94">DATA ENGINEERING  /  CLOUD PROVISIONING (IaC)  /</text>
+        <text x="140" y="112">BIG DATA STREAMING  /  BI DATA WAREHOUSING  /</text>
+
+        <text x="140" y="137" font-weight="500" fill="#202427">BUILDING REPRODUCIBLE DATA PIPELINES, CONTAINERIZED INGESTION</text>
+        <text x="140" y="155" font-weight="500" fill="#202427">WORKFLOWS &amp; ANALYTICAL DATABASES — DATAOPS &amp; FINTECH  /</text>
+
+        <text x="140" y="181">IV SEALED WORKS   ·   II IN FORGE   ·   II MMXXVII HORIZON  /</text>
+      </g>
+
+      <a href="mailto:marwan.ibrahim.ali.shiha@gmail.com" target="_blank" class="dispatch-link">
+        <text x="140" y="208" class="mono-atelier" font-size="11.2" letter-spacing="1.1" fill="#171e24" font-weight="700">MARWAN.IBRAHIM.ALI.SHIHA@GMAIL.COM  ↗</text>
+      </a>
+
+      <text x="742" y="222" class="mono-atelier" font-size="9.8" letter-spacing="2.4" fill="#4b5155" font-weight="600" text-anchor="end">XII . MMXXVI</text>
+    </g>
+
+    <!-- ================================================================== -->
+    <!-- RIGHT RECESSED RELIQUARY ALCOVE: RUNIC SWORD IN FOG (Refs 1106/1149)-->
+    <!-- ================================================================== -->
+    <g id="reliquary-alcove">
+      <rect x="873" y="53" width="270" height="420" fill="#15181b"/>
+      <g clip-path="url(#alcoveClip)">
+        <rect x="876" y="56" width="264" height="414" fill="url(#mistAlcoveSky)"/>
+        <rect x="876" y="56" width="264" height="414" fill="#ffffff" filter="url(#concreteGrain)" opacity="0.45"/>
+
+        <!-- Distant Soft-Focused Misty Evergreen Boughs & Slender Pole in Dense Fog (Ref 1106337464752458919) -->
+        <g filter="url(#distantTreeBlur)">
+          <!-- Left organic tiered conifer receding in mist -->
+          <g fill="#2b3334" fill-opacity="0.38">
+            <path d="M 918,284 L 906,308 L 912,307 L 898,332 L 906,331 L 891,358 L 901,357 L 884,386 L 896,385 L 880,418 L 954,418 L 938,385 L 948,386 L 933,357 L 943,358 L 929,331 L 936,332 L 924,307 L 929,308 Z"/>
+            <rect x="915" y="414" width="6" height="18"/>
+          </g>
+          <!-- Center-left fainter distant tree in deep fog -->
+          <g fill="#3a4244" fill-opacity="0.20">
+            <path d="M 962,316 L 952,338 L 957,338 L 946,362 L 952,362 L 940,392 L 984,392 L 972,362 L 978,362 L 967,338 L 972,338 Z"/>
+          </g>
+          <!-- Right distant tiered conifer dissolving into bright mist -->
+          <g fill="#353d3f" fill-opacity="0.25">
+            <path d="M 1098,302 L 1088,324 L 1093,324 L 1081,349 L 1088,349 L 1075,378 L 1083,378 L 1069,412 L 1126,412 L 1113,378 L 1121,378 L 1108,349 L 1115,349 L 1103,324 L 1108,324 Z"/>
+          </g>
+          <!-- Slender misty lamp-pole silhouette from Ref 1106337464752458919 -->
+          <line x1="1060" y1="196" x2="1065" y2="425" stroke="#363e40" stroke-width="1.4" stroke-opacity="0.36"/>
+          <circle cx="1060" cy="195" r="2.3" fill="#363e40" fill-opacity="0.36"/>
+        </g>
+
+        <!-- Wet Cracked Concrete Ground Plane -->
+        <rect x="876" y="412" width="264" height="32" fill="#23282b" fill-opacity="0.72"/>
+        <path d="M 1030,414 L 1037,428 L 1033,440" fill="none" stroke="#131618" stroke-width="0.95" stroke-opacity="0.55"/>
+
+        <!-- Rear Drifting Fog Layer -->
+        <g class="mist-layer-b" filter="url(#mistSoftBlur)">
+          <ellipse cx="1008" cy="305" rx="150" ry="66" fill="url(#fogCloudB)"/>
+          <ellipse cx="948"  cy="214" rx="124" ry="50" fill="url(#fogCloudA)" opacity="0.68"/>
+        </g>
+
+        <!-- FORGED RUNIC STEEL LONGSWORD (Ref 1149192029963015850.jpg) -->
+        <g id="forged-runic-sword" transform="translate(1008, 76)">
+          <ellipse cx="3" cy="182" rx="9" ry="152" fill="#13171a" fill-opacity="0.30" filter="url(#softSpecularBlur)"/>
+
+          <!-- 1. Open-Diamond Forged Pommel -->
+          <path d="M 0,4 L 15,15 L 11,30 L 5,48 L -5,48 L -11,30 L -15,15 Z" fill="url(#swordCrossguard)" stroke="#22272c" stroke-width="1"/>
+          <polygon points="0,11 7,17 0,23 -7,17" fill="#2a3035" stroke="#e6ecf2" stroke-width="0.85"/>
+          <line x1="0" y1="24" x2="0" y2="47" stroke="#f0f4f8" stroke-width="0.85" stroke-opacity="0.75"/>
+
+          <!-- 2. Wire-Bound Obsidian Hilt Grip -->
+          <path d="M -5.5,48 L 5.5,48 L 7,114 L -7,114 Z" fill="#111316" stroke="#2b3036" stroke-width="0.8"/>
+          <g stroke="#6b737b" stroke-width="0.65" stroke-opacity="0.60">
+            <line x1="-5.5" y1="56"  x2="5.5" y2="58"/>
+            <line x1="-5.8" y1="64"  x2="5.8" y2="66"/>
+            <line x1="-6.0" y1="72"  x2="6.0" y2="74"/>
+            <line x1="-6.2" y1="80"  x2="6.2" y2="82"/>
+            <line x1="-6.4" y1="88"  x2="6.4" y2="90"/>
+            <line x1="-6.6" y1="96"  x2="6.6" y2="98"/>
+            <line x1="-6.8" y1="104" x2="6.8" y2="106"/>
+          </g>
+          <rect x="-6.8" y="78" width="13.6" height="3.2" rx="1" fill="#949ca4" stroke="#1d2125" stroke-width="0.6"/>
+
+          <!-- 3. Sweeping Flared Medieval Crossguard -->
+          <path d="M -68,121 L -62,111 L -56,116 L -12,113 L 0,110 L 12,113 L 56,116 L 62,111 L 68,121 L 62,131 L 56,124 L 13,122 L 0,134 L -13,122 L -56,124 L -62,131 Z"
+                fill="url(#swordCrossguard)" stroke="#1e2328" stroke-width="1.05"/>
+          <path d="M -61,113 L -55,117 L -11,114 L 0,111.5 L 11,114 L 55,117 L 61,113" fill="none" stroke="#f5f8fb" stroke-width="0.9" stroke-opacity="0.85"/>
+          <polygon points="0,114 6,120 0,129 -6,120" fill="#b4bcc4" stroke="#2a3036" stroke-width="0.7"/>
+
+          <!-- 4. Twin-Beveled Forged Steel Blade (tapers to point cleanly above nameplate plinth!) -->
+          <polygon points="-11.5,124 0,133 0,352 -6.5,332" fill="url(#swordBladeLeft)"/>
+          <polygon points="11.5,124 0,133 0,352 6.5,332" fill="url(#swordBladeRight)"/>
+          <path d="M -11.5,124 L -6.5,332 L 0,352 L 6.5,332 L 11.5,124" fill="none" stroke="#24292f" stroke-width="0.9"/>
+          <rect x="-2.8" y="140" width="5.6" height="176" rx="2.6" fill="#545c64" stroke="#e6edf3" stroke-width="0.6" stroke-opacity="0.78"/>
+          <path d="M -6.5,136 C -3,140 -2,144 0,147 C 2,144 3,140 6.5,136" fill="none" stroke="#292f35" stroke-width="0.8"/>
+
+          <!-- Engraved Geometric Runes along the Blade Fuller -->
+          <g class="blade-rune" stroke="#f5f9fc" stroke-width="0.95" fill="none" stroke-linecap="round">
+            <path d="M 0,156 L 0,165 M 0,158 L 2.3,161 M 0,161 L -2.3,164"/>
+            <polygon points="0,172 2.3,176 0,180 -2.3,176"/>
+            <path d="M 0,187 L 0,197 M -2.1,190 L 2.1,194 M 2.1,190 L -2.1,194"/>
+            <path d="M 0,204 L 0,214 M 0,206 L 2.3,209 L 0,212"/>
+            <polygon points="0,221 2.1,225 0,229 -2.1,225"/>
+            <path d="M 0,236 L 0,246 M -2.3,239 L 0,242 L 2.3,239"/>
+            <path d="M 0,253 L 0,263 M 0,255 L -2.3,258 M 0,259 L 2.3,262"/>
+            <circle cx="0" cy="273" r="1.9"/>
+          </g>
+        </g>
+
+        <!-- Dense Creamy Foreground Volumetric Mist Shrouding Lower Blade (Toggleable via #atmosToggleBtn) -->
+        <g id="interactiveMistVeil" opacity="1">
+          <g class="mist-layer-a" filter="url(#mistSoftBlur)">
+            <ellipse cx="1008" cy="396" rx="175" ry="54" fill="url(#fogCloudA)"/>
+            <ellipse cx="945"  cy="372" rx="135" ry="44" fill="url(#fogCloudA)"/>
+            <ellipse cx="1070" cy="356" rx="135" ry="42" fill="url(#fogCloudB)"/>
+            <ellipse cx="1008" cy="426" rx="165" ry="42" fill="url(#fogCloudA)"/>
+          </g>
+          <animate attributeName="opacity" values="1;0.10;0.10;1" keyTimes="0;0.18;0.82;1" dur="4.8s" begin="atmosToggleBtn.click" fill="remove"/>
+        </g>
+
+        <!-- Dedicated Engraved Dark Iron Reliquary Nameplate Plinth at Bottom of Alcove (Zero Sword Overlap!) -->
+        <rect x="876" y="440" width="264" height="30" fill="#181c1f" fill-opacity="0.92"/>
+        <line x1="876" y1="440" x2="1140" y2="440" stroke="#7d868f" stroke-width="0.8" stroke-opacity="0.65"/>
+        <text x="1008" y="459" class="mono-atelier" font-size="9.0" font-weight="600" letter-spacing="2.4" fill="#d4dce3" text-anchor="middle">FIG. I  //  FERRUM &amp; NEBULA</text>
+
+        <rect x="876" y="56" width="264" height="414" fill="none" stroke="#0e1113" stroke-width="3.5" stroke-opacity="0.55"/>
+      </g>
+
+      <rect x="876" y="56" width="264" height="414" fill="none" stroke="#d2d9e0" stroke-width="0.95" stroke-opacity="0.58"/>
+
+      <!-- Interactive Mist Seal Toggle -->
+      <g id="atmosToggleBtn" class="filter-key" transform="translate(1028, 66)">
+        <title>Click in standalone SVG view to part and restore the mist veil</title>
+        <rect x="0" y="0" width="100" height="22" rx="1" fill="#21262a" fill-opacity="0.86" stroke="#9ea6ae" stroke-width="0.85"/>
+        <circle cx="11" cy="11" r="2.5" fill="#dce4ea" class="forge-beacon"/>
+        <text x="21" y="14.5" class="mono-atelier" font-size="8.6" font-weight="600" letter-spacing="1.5" fill="#e5ebf0">ATMOS: MIST</text>
+      </g>
+    </g>
+  </g>
+  <!-- ==================================================================== -->
+  <!-- CHAMBER II: ARSENAL & MATERIEL (02 // TECHNICAL STACK)               -->
+  <!-- ==================================================================== -->
+  <g id="chamber-stack">
+    <rect x="34" y="516" width="1132" height="324" fill="#1c1f22" stroke="#3c4248" stroke-width="1.1"/>
+    <rect x="34" y="516" width="1132" height="324" fill="#ffffff" filter="url(#concreteGrain)" opacity="0.5"/>
+
+    <rect x="34" y="516" width="1132" height="44" fill="#272c31" stroke="#454c54" stroke-width="0.9"/>
+    <text x="58" y="543" class="serif-roman" font-size="16" font-weight="700" letter-spacing="4.2" fill="#e0e6ec">II  //  ARSENAL &amp; MATERIEL</text>
+    <text x="1142" y="542" class="mono-atelier" font-size="10.2" letter-spacing="2.4" fill="#98a1aa" text-anchor="end">02 / TECHNICAL STACK SPECIFICATION</text>    <g class="stack-bay">
+      <rect x="54" y="576" width="356" height="110" fill="url(#concreteTablet)"/>
+      <rect class="bay-sheen" x="54" y="576" width="356" height="110" fill="url(#overheadArcLight)" pointer-events="none"/>
+      <rect class="bay-border" x="54" y="576" width="356" height="110" fill="none" stroke="#4d555e" stroke-width="1" stroke-opacity="0.82"/>
+            <g class="corner-pins" pointer-events="none">
+        <circle cx="61.5" cy="583.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="402.5" cy="583.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="61.5" cy="678.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="402.5" cy="678.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+      </g>
+      <rect x="70" y="589" width="44" height="21" fill="#171a1d" stroke="#707982" stroke-width="0.75"/>
+      <text x="92" y="603" class="mono-atelier" font-size="10" font-weight="700" letter-spacing="1.2" fill="#d4dce3" text-anchor="middle">M.01</text>
+      <text x="124" y="601" class="serif-roman" font-size="12.5" font-weight="700" letter-spacing="1.8" fill="#e5ebf0">CORE LANGUAGES</text>
+      <text x="124" y="615" class="mono-atelier" font-size="8.6" letter-spacing="1.1" fill="#8b949d">COMPUTE &amp; QUERY PRIMITIVES</text>
+      <line x1="68" y1="622" x2="396" y2="622" stroke="#40474e" stroke-width="0.8"/>
+      <text x="70" y="644" class="mono-atelier" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#d6dde4">PYTHON 3   ·   SQL (POSTGRES / T-SQL / BQ)</text>
+      <text x="70" y="666" class="mono-atelier" font-size="9.4" letter-spacing="0.4" fill="#9ba4ad">BASH / POSIX SHELL   ·   TYPED CLI DESIGN</text>
+    </g>    <g class="stack-bay">
+      <rect x="422" y="576" width="356" height="110" fill="url(#concreteTablet)"/>
+      <rect class="bay-sheen" x="422" y="576" width="356" height="110" fill="url(#overheadArcLight)" pointer-events="none"/>
+      <rect class="bay-border" x="422" y="576" width="356" height="110" fill="none" stroke="#4d555e" stroke-width="1" stroke-opacity="0.82"/>
+            <g class="corner-pins" pointer-events="none">
+        <circle cx="429.5" cy="583.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="770.5" cy="583.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="429.5" cy="678.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="770.5" cy="678.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+      </g>
+      <rect x="438" y="589" width="44" height="21" fill="#171a1d" stroke="#707982" stroke-width="0.75"/>
+      <text x="460" y="603" class="mono-atelier" font-size="10" font-weight="700" letter-spacing="1.2" fill="#d4dce3" text-anchor="middle">M.02</text>
+      <text x="492" y="601" class="serif-roman" font-size="12.5" font-weight="700" letter-spacing="1.8" fill="#e5ebf0">DATA ENGINES &amp; STORAGE</text>
+      <text x="492" y="615" class="mono-atelier" font-size="8.6" letter-spacing="1.1" fill="#8b949d">RELATIONAL, WAREHOUSE &amp; COLUMNAR</text>
+      <line x1="436" y1="622" x2="764" y2="622" stroke="#40474e" stroke-width="0.8"/>
+      <text x="438" y="644" class="mono-atelier" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#d6dde4">POSTGRESQL 17  ·  SQL SERVER 2022  ·  ORACLE</text>
+      <text x="438" y="666" class="mono-atelier" font-size="9.4" letter-spacing="0.4" fill="#9ba4ad">BIGQUERY  ·  PANDAS  ·  PYARROW  ·  PARQUET</text>
+    </g>    <g class="stack-bay">
+      <rect x="790" y="576" width="356" height="110" fill="url(#concreteTablet)"/>
+      <rect class="bay-sheen" x="790" y="576" width="356" height="110" fill="url(#overheadArcLight)" pointer-events="none"/>
+      <rect class="bay-border" x="790" y="576" width="356" height="110" fill="none" stroke="#4d555e" stroke-width="1" stroke-opacity="0.82"/>
+            <g class="corner-pins" pointer-events="none">
+        <circle cx="797.5" cy="583.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="1138.5" cy="583.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="797.5" cy="678.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="1138.5" cy="678.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+      </g>
+      <rect x="806" y="589" width="44" height="21" fill="#171a1d" stroke="#707982" stroke-width="0.75"/>
+      <text x="828" y="603" class="mono-atelier" font-size="10" font-weight="700" letter-spacing="1.2" fill="#d4dce3" text-anchor="middle">M.03</text>
+      <text x="860" y="601" class="serif-roman" font-size="12.5" font-weight="700" letter-spacing="1.8" fill="#e5ebf0">STREAMING &amp; DISTRIBUTED</text>
+      <text x="860" y="615" class="mono-atelier" font-size="8.6" letter-spacing="1.1" fill="#8b949d">EVENT BROKERS, SPARK &amp; ETL</text>
+      <line x1="804" y1="622" x2="1132" y2="622" stroke="#40474e" stroke-width="0.8"/>
+      <text x="806" y="644" class="mono-atelier" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#d6dde4">APACHE KAFKA (KRAFT)  ·  SPARK / PYSPARK</text>
+      <text x="806" y="666" class="mono-atelier" font-size="9.4" letter-spacing="0.4" fill="#9ba4ad">APACHE NIFI   ·   SSIS ETL   ·   SQLALCHEMY</text>
+    </g>    <g class="stack-bay">
+      <rect x="54" y="700" width="356" height="110" fill="url(#concreteTablet)"/>
+      <rect class="bay-sheen" x="54" y="700" width="356" height="110" fill="url(#overheadArcLight)" pointer-events="none"/>
+      <rect class="bay-border" x="54" y="700" width="356" height="110" fill="none" stroke="#4d555e" stroke-width="1" stroke-opacity="0.82"/>
+            <g class="corner-pins" pointer-events="none">
+        <circle cx="61.5" cy="707.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="402.5" cy="707.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="61.5" cy="802.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="402.5" cy="802.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+      </g>
+      <rect x="70" y="713" width="44" height="21" fill="#171a1d" stroke="#707982" stroke-width="0.75"/>
+      <text x="92" y="727" class="mono-atelier" font-size="10" font-weight="700" letter-spacing="1.2" fill="#d4dce3" text-anchor="middle">M.04</text>
+      <text x="124" y="725" class="serif-roman" font-size="12.5" font-weight="700" letter-spacing="1.8" fill="#e5ebf0">CLOUD &amp; INFRASTRUCTURE</text>
+      <text x="124" y="739" class="mono-atelier" font-size="8.6" letter-spacing="1.1" fill="#8b949d">CONTAINERS &amp; DECLARATIVE IaC</text>
+      <line x1="68" y1="746" x2="396" y2="746" stroke="#40474e" stroke-width="0.8"/>
+      <text x="70" y="768" class="mono-atelier" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#d6dde4">DOCKER &amp; COMPOSE   ·   TERRAFORM (CLOUD IaC)</text>
+      <text x="70" y="790" class="mono-atelier" font-size="9.4" letter-spacing="0.4" fill="#9ba4ad">GCP (GCS · BIGQUERY)  ·  UBUNTU LINUX  ·  GIT</text>
+    </g>    <g class="stack-bay">
+      <rect x="422" y="700" width="356" height="110" fill="url(#concreteTablet)"/>
+      <rect class="bay-sheen" x="422" y="700" width="356" height="110" fill="url(#overheadArcLight)" pointer-events="none"/>
+      <rect class="bay-border" x="422" y="700" width="356" height="110" fill="none" stroke="#4d555e" stroke-width="1" stroke-opacity="0.82"/>
+            <g class="corner-pins" pointer-events="none">
+        <circle cx="429.5" cy="707.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="770.5" cy="707.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="429.5" cy="802.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="770.5" cy="802.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+      </g>
+      <rect x="438" y="713" width="44" height="21" fill="#171a1d" stroke="#707982" stroke-width="0.75"/>
+      <text x="460" y="727" class="mono-atelier" font-size="10" font-weight="700" letter-spacing="1.2" fill="#d4dce3" text-anchor="middle">M.05</text>
+      <text x="492" y="725" class="serif-roman" font-size="12.5" font-weight="700" letter-spacing="1.8" fill="#e5ebf0">TOOLING, BI &amp; ANALYTICS</text>
+      <text x="492" y="739" class="mono-atelier" font-size="8.6" letter-spacing="1.1" fill="#8b949d">INTERFACE &amp; OBSERVABILITY LAYER</text>
+      <line x1="436" y1="746" x2="764" y2="746" stroke="#40474e" stroke-width="0.8"/>
+      <text x="438" y="768" class="mono-atelier" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#d6dde4">UV   ·   CLICK &amp; RICH   ·   POWER BI   ·   GRAFANA</text>
+      <text x="438" y="790" class="mono-atelier" font-size="9.4" letter-spacing="0.4" fill="#9ba4ad">PGADMIN   ·   SSMS   ·   JUPYTER   ·   REPORTLAB</text>
+    </g>    <g class="stack-bay">
+      <rect x="790" y="700" width="356" height="110" fill="url(#concreteTablet)"/>
+      <rect class="bay-sheen" x="790" y="700" width="356" height="110" fill="url(#overheadArcLight)" pointer-events="none"/>
+      <rect class="bay-border" x="790" y="700" width="356" height="110" fill="none" stroke="#4d555e" stroke-width="1" stroke-opacity="0.82"/>
+            <g class="corner-pins" pointer-events="none">
+        <circle cx="797.5" cy="707.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="1138.5" cy="707.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="797.5" cy="802.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+        <circle cx="1138.5" cy="802.5" r="1.8" fill="#15181b" stroke="#8d959d" stroke-width="0.6" stroke-opacity="0.6"/>
+      </g>
+      <rect x="806" y="713" width="44" height="21" fill="#171a1d" stroke="#707982" stroke-width="0.75"/>
+      <text x="828" y="727" class="mono-atelier" font-size="10" font-weight="700" letter-spacing="1.2" fill="#d4dce3" text-anchor="middle">M.06</text>
+      <text x="860" y="725" class="serif-roman" font-size="12.5" font-weight="700" letter-spacing="1.8" fill="#e5ebf0">MMXXVII HORIZON STACK</text>
+      <text x="860" y="739" class="mono-atelier" font-size="8.6" letter-spacing="1.1" fill="#8b949d">ORCHESTRATION &amp; LAKEHOUSE ROADMAP</text>
+      <line x1="804" y1="746" x2="1132" y2="746" stroke="#40474e" stroke-width="0.8"/>
+      <text x="806" y="768" class="mono-atelier" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#d6dde4">KESTRA   ·   DLT   ·   DBT   ·   APACHE FLINK</text>
+      <text x="806" y="790" class="mono-atelier" font-size="9.4" letter-spacing="0.4" fill="#9ba4ad">BRUIN   ·   DATAPROC   ·   GITHUB ACTIONS CI/CD</text>
+    </g>  </g>
+
+  <!-- ==================================================================== -->
+  <!-- CHAMBER III: FEATURED RELIC — BASIC-DOCKERIZED-PIPELINE-TOOL         -->
+  <!-- ==================================================================== -->
+  <g id="chamber-featured-pipeline">
+    <a href="https://github.com/marwan-shiha/Basic-Dockerized-Pipeline-Tool" target="_blank" class="relic-link">
+      <title>Open github.com/marwan-shiha/Basic-Dockerized-Pipeline-Tool</title>
+      <rect x="32" y="860" width="1136" height="300" fill="#0c0e10"/>
+
+      <g clip-path="url(#relicClip)">
+        <rect x="34" y="862" width="1132" height="296" fill="url(#brushedSteelRelic)"/>
+        <rect x="34" y="862" width="1132" height="296" fill="#ffffff" filter="url(#brushedMetalGrain)"/>
+        <rect x="34" y="862" width="1132" height="296" fill="url(#damaskRelief)" opacity="0.28"/>
+
+        <path d="M 34,873 Q 600,900 1166,871 L 1166,884 Q 600,913 34,884 Z" fill="url(#overheadArcLight)" filter="url(#softSpecularBlur)"/>
+
+        <!-- Recessed Dark Iron Conduit Trench (x=56..1144, width=1088) -->
+        <rect x="56" y="960" width="1088" height="134" fill="#1a1e22" fill-opacity="0.93" stroke="#3c434a" stroke-width="1.15"/>
+        <rect x="62" y="966" width="1076" height="122" fill="none" stroke="#565f68" stroke-width="0.65" stroke-dasharray="4 4"/>
+      </g>
+
+      <rect class="relic-frame" x="34" y="862" width="1132" height="296" fill="none" stroke="#ccd4dc" stroke-width="1.15"/>
+
+      <text x="58" y="890" class="mono-atelier" font-size="10.5" font-weight="700" letter-spacing="2.5" fill="#1c2126">III  //  FEATURED OPEN-SOURCE ARTIFACT   ·   DATA TOOLING CLI</text>
+      <rect x="844" y="874" width="300" height="23" fill="#1c2025" stroke="#d8dfe6" stroke-width="0.85"/>
+      <text x="994" y="889" class="mono-atelier" font-size="9.4" font-weight="700" letter-spacing="1.7" fill="#eaeff4" text-anchor="middle">SEALED OSS  ·  NOV MMXXVI  ·  GITHUB ↗</text>      <g class="stamped-type" aria-label="BASIC-DOCKERIZED-PIPELINE-TOOL">
+        <text x="58.81" y="929" font-family="'Palatino Linotype', 'Palatino', 'Book Antiqua', 'Cinzel', Georgia, serif" font-size="26" font-weight="600" letter-spacing="5" text-anchor="start" fill="#f2f6fa" fill-opacity="0.76" pointer-events="none">BASIC-DOCKERIZED-PIPELINE-TOOL</text>
+        <text x="57.19" y="927.1" font-family="'Palatino Linotype', 'Palatino', 'Book Antiqua', 'Cinzel', Georgia, serif" font-size="26" font-weight="600" letter-spacing="5" text-anchor="start" fill="#16191d" fill-opacity="0.88" pointer-events="none">BASIC-DOCKERIZED-PIPELINE-TOOL</text>
+        <text x="58" y="928" font-family="'Palatino Linotype', 'Palatino', 'Book Antiqua', 'Cinzel', Georgia, serif" font-size="26" font-weight="600" letter-spacing="5" text-anchor="start" fill="url(#stampedCore)" stroke="#23282e" stroke-width="0.35">BASIC-DOCKERIZED-PIPELINE-TOOL</text>
+      </g>      <text x="58" y="948" class="mono-atelier" font-size="10.2" font-weight="600" letter-spacing="1.3" fill="#1e2328">STANDALONE CROSS-PLATFORM CSV &amp; PARQUET-TO-POSTGRESQL CLI WITH AUTOMATED CONTAINER ORCHESTRATION</text>
+
+      <!-- ================================================================ -->
+      <!-- 5-STAGE LIVING CONDUIT SCHEMATIC (Exact centered geometry!)      -->
+      <!-- 5 boxes * 176px + 4 pipes * 42px = 880 + 168 = 1048px            -->
+      <!-- Trench x=56..1144 (1088px) -> 20px padding each side: x=76..1124 -->
+      <!-- ================================================================ -->
+      <g stroke="#4b535b" stroke-width="7" fill="none">
+        <line x1="252" y1="1027" x2="294" y2="1027"/>
+        <line x1="470" y1="1027" x2="512" y2="1027"/>
+        <line x1="688" y1="1027" x2="730" y2="1027"/>
+        <line x1="906" y1="1027" x2="948" y2="1027"/>
+      </g>
+      <g class="conduit-pipe" stroke="#e4ebf2" stroke-width="2.1" stroke-dasharray="10 18" fill="none">
+        <line x1="250" y1="1027" x2="950" y2="1027"/>
+      </g>      <g transform="translate(76, 980)">
+        <rect class="stage-box" x="0" y="0" width="176" height="94" fill="#252a30" stroke="#7d8791" stroke-width="1"/>
+        <rect x="3" y="3" width="170" height="19" fill="#16191c"/>
+        <text x="88" y="16" class="mono-atelier" font-size="8.8" font-weight="700" letter-spacing="1.9" fill="#b9c2ca" text-anchor="middle">STAGE I</text>
+        <text x="88" y="43" class="serif-roman" font-size="11.8" font-weight="700" letter-spacing="1.4" fill="#eef3f7" text-anchor="middle">SOURCE INTAKE</text>
+        <line x1="14" y1="52" x2="162" y2="52" stroke="#454d55" stroke-width="0.75"/>
+        <text x="88" y="68" class="mono-atelier" font-size="9.0" letter-spacing="0.7" fill="#c9d2da" text-anchor="middle">LOCAL DISK OR URL</text>
+        <text x="88" y="83" class="mono-atelier" font-size="8.6" letter-spacing="0.7" fill="#8f99a3" text-anchor="middle">.CSV &amp; .PARQUET</text>
+      </g>      <g transform="translate(294, 980)">
+        <rect class="stage-box" x="0" y="0" width="176" height="94" fill="#252a30" stroke="#7d8791" stroke-width="1"/>
+        <rect x="3" y="3" width="170" height="19" fill="#16191c"/>
+        <text x="88" y="16" class="mono-atelier" font-size="8.8" font-weight="700" letter-spacing="1.9" fill="#b9c2ca" text-anchor="middle">STAGE II</text>
+        <text x="88" y="43" class="serif-roman" font-size="11.8" font-weight="700" letter-spacing="1.4" fill="#eef3f7" text-anchor="middle">DATA PROFILER</text>
+        <line x1="14" y1="52" x2="162" y2="52" stroke="#454d55" stroke-width="0.75"/>
+        <text x="88" y="68" class="mono-atelier" font-size="9.0" letter-spacing="0.7" fill="#c9d2da" text-anchor="middle">NULL &amp; DUP AUDIT</text>
+        <text x="88" y="83" class="mono-atelier" font-size="8.6" letter-spacing="0.7" fill="#8f99a3" text-anchor="middle">SCHEMA INSPECTION</text>
+      </g>      <g transform="translate(512, 980)">
+        <rect class="stage-box" x="0" y="0" width="176" height="94" fill="#252a30" stroke="#7d8791" stroke-width="1"/>
+        <rect x="3" y="3" width="170" height="19" fill="#16191c"/>
+        <text x="88" y="16" class="mono-atelier" font-size="8.8" font-weight="700" letter-spacing="1.9" fill="#b9c2ca" text-anchor="middle">STAGE III</text>
+        <text x="88" y="43" class="serif-roman" font-size="11.8" font-weight="700" letter-spacing="1.4" fill="#eef3f7" text-anchor="middle">CLEANING FORGE</text>
+        <line x1="14" y1="52" x2="162" y2="52" stroke="#454d55" stroke-width="0.75"/>
+        <text x="88" y="68" class="mono-atelier" font-size="9.0" letter-spacing="0.7" fill="#c9d2da" text-anchor="middle">INTERACTIVE CLI</text>
+        <text x="88" y="83" class="mono-atelier" font-size="8.6" letter-spacing="0.7" fill="#8f99a3" text-anchor="middle">USER TRANSFORMS</text>
+      </g>      <g transform="translate(730, 980)">
+        <rect class="stage-box" x="0" y="0" width="176" height="94" fill="#252a30" stroke="#7d8791" stroke-width="1"/>
+        <rect x="3" y="3" width="170" height="19" fill="#16191c"/>
+        <text x="88" y="16" class="mono-atelier" font-size="8.8" font-weight="700" letter-spacing="1.9" fill="#b9c2ca" text-anchor="middle">STAGE IV</text>
+        <text x="88" y="43" class="serif-roman" font-size="11.8" font-weight="700" letter-spacing="1.4" fill="#eef3f7" text-anchor="middle">ORCHESTRATOR</text>
+        <line x1="14" y1="52" x2="162" y2="52" stroke="#454d55" stroke-width="0.75"/>
+        <text x="88" y="68" class="mono-atelier" font-size="9.0" letter-spacing="0.7" fill="#c9d2da" text-anchor="middle">DOCKER COMPOSE</text>
+        <text x="88" y="83" class="mono-atelier" font-size="8.6" letter-spacing="0.7" fill="#8f99a3" text-anchor="middle">AUTO STACK BOOT</text>
+      </g>      <g transform="translate(948, 980)">
+        <rect class="stage-box" x="0" y="0" width="176" height="94" fill="#252a30" stroke="#7d8791" stroke-width="1"/>
+        <rect x="3" y="3" width="170" height="19" fill="#16191c"/>
+        <text x="88" y="16" class="mono-atelier" font-size="8.8" font-weight="700" letter-spacing="1.9" fill="#b9c2ca" text-anchor="middle">STAGE V</text>
+        <text x="88" y="43" class="serif-roman" font-size="11.8" font-weight="700" letter-spacing="1.4" fill="#eef3f7" text-anchor="middle">ANALYTICAL VAULT</text>
+        <line x1="14" y1="52" x2="162" y2="52" stroke="#454d55" stroke-width="0.75"/>
+        <text x="88" y="68" class="mono-atelier" font-size="9.0" letter-spacing="0.7" fill="#c9d2da" text-anchor="middle">POSTGRES + PGADMIN</text>
+        <text x="88" y="83" class="mono-atelier" font-size="8.6" letter-spacing="0.7" fill="#8f99a3" text-anchor="middle">CHUNKED RICH LOAD</text>
+      </g>      <rect x="56" y="1104" width="1088" height="36" fill="#1b1f23" stroke="#4c545c" stroke-width="0.95"/>
+      <text x="74" y="1126" class="mono-atelier" font-size="9.8" font-weight="600" letter-spacing="1.1" fill="#d0d8e0">MATERIEL //  PYTHON  ·  UV  ·  CLICK  ·  RICH  ·  PANDAS  ·  PYARROW  ·  SQLALCHEMY  ·  DOCKER  ·  POSTGRESQL</text>
+      <text x="1126" y="1126" class="mono-atelier" font-size="10" font-weight="700" letter-spacing="1.6" fill="#f0f5f9" text-anchor="end">GITHUB.COM/MARWAN-SHIHA  ──►</text>
+    </a>
+  </g>
+  <!-- ==================================================================== -->
+  <!-- CHAMBER IV: CODEX OPERUM — INTERACTIVE ENGINEERING PROJECT MATRIX    -->
+  <!-- ==================================================================== -->
+  <g id="chamber-codex">
+    <rect x="34" y="1180" width="1132" height="844" fill="#1b1e21" stroke="#3c4248" stroke-width="1.1"/>
+    <rect x="34" y="1180" width="1132" height="844" fill="#ffffff" filter="url(#concreteGrain)" opacity="0.5"/>
+
+    <!-- Top Lintel & Declarative SMIL Filter Selector Keys -->
+    <rect x="34" y="1180" width="1132" height="54" fill="#262b30" stroke="#464d55" stroke-width="0.9"/>
+    <text x="58" y="1213" class="serif-roman" font-size="16" font-weight="700" letter-spacing="4.0" fill="#e2e8ee">IV  //  CODEX OPERUM — ENGINEERING ARCHIVE</text>
+
+    <g transform="translate(626, 1193)">
+      <g id="flt_all" class="filter-key">
+        <title>Illuminate all VIII engineering works</title>
+        <rect x="0" y="0" width="118" height="28" fill="#22272c" stroke="#677079" stroke-width="0.95"/>
+        <rect x="0" y="0" width="118" height="28" fill="#373e45" stroke="#dce4ec" stroke-width="1.3" pointer-events="none">
+          <set attributeName="display" to="inline" begin="flt_all.click"/>
+          <set attributeName="display" to="none"   begin="flt_done.click;flt_active.click;flt_plan.click"/>
+        </rect>
+        <text x="59" y="18" class="mono-atelier" font-size="9.4" font-weight="700" letter-spacing="1.4" fill="#eef3f7" text-anchor="middle" pointer-events="none">ALL · VIII</text>
+      </g>
+      <g id="flt_done" class="filter-key" transform="translate(126, 0)">
+        <title>Spotlight Sealed / Completed works (IV)</title>
+        <rect x="0" y="0" width="126" height="28" fill="#22272c" stroke="#677079" stroke-width="0.95"/>
+        <rect x="0" y="0" width="126" height="28" fill="#373e45" stroke="#e4ecf3" stroke-width="1.3" display="none" pointer-events="none">
+          <set attributeName="display" to="inline" begin="flt_done.click"/>
+          <set attributeName="display" to="none"   begin="flt_all.click;flt_active.click;flt_plan.click"/>
+        </rect>
+        <text x="63" y="18" class="mono-atelier" font-size="9.4" font-weight="600" letter-spacing="1.4" fill="#c9d2da" text-anchor="middle" pointer-events="none">SEALED · IV</text>
+      </g>
+      <g id="flt_active" class="filter-key" transform="translate(260, 0)">
+        <title>Spotlight Active In-Forge works (II)</title>
+        <rect x="0" y="0" width="128" height="28" fill="#22272c" stroke="#677079" stroke-width="0.95"/>
+        <rect x="0" y="0" width="128" height="28" fill="#383129" stroke="#ddb688" stroke-width="1.3" display="none" pointer-events="none">
+          <set attributeName="display" to="inline" begin="flt_active.click"/>
+          <set attributeName="display" to="none"   begin="flt_all.click;flt_done.click;flt_plan.click"/>
+        </rect>
+        <text x="64" y="18" class="mono-atelier" font-size="9.4" font-weight="600" letter-spacing="1.4" fill="#dec7aa" text-anchor="middle" pointer-events="none">IN FORGE · II</text>
+      </g>
+      <g id="flt_plan" class="filter-key" transform="translate(396, 0)">
+        <title>Spotlight MMXXVII Horizon works (II)</title>
+        <rect x="0" y="0" width="124" height="28" fill="#22272c" stroke="#677079" stroke-width="0.95"/>
+        <rect x="0" y="0" width="124" height="28" fill="#343b42" stroke="#cfd8e0" stroke-width="1.3" display="none" pointer-events="none">
+          <set attributeName="display" to="inline" begin="flt_plan.click"/>
+          <set attributeName="display" to="none"   begin="flt_all.click;flt_done.click;flt_active.click"/>
+        </rect>
+        <text x="62" y="18" class="mono-atelier" font-size="9.4" font-weight="600" letter-spacing="1.4" fill="#b0b9c2" text-anchor="middle" pointer-events="none">HORIZON · II</text>
+      </g>
+    </g>    <g id="tab1" class="tabula-card" opacity="1">
+      <rect x="54" y="1252" width="536" height="158" fill="url(#concreteTablet)"/>
+      <rect class="tabula-glint" x="54" y="1252" width="536" height="158" fill="url(#overheadArcLight)" pointer-events="none"/>
+      <rect class="tabula-bezel" x="54" y="1252" width="536" height="158" fill="none" stroke="#4d555e" stroke-width="1"/>
+      <rect x="54" y="1252" width="536" height="158" fill="none" stroke="#eef4fa" stroke-width="1.9" display="none" pointer-events="none">
+        <set attributeName="display" to="inline" begin="tab1.click"/>
+        <set attributeName="display" to="none"   begin="tab2.click;tab3.click;tab4.click;tab5.click;tab6.click;tab7.click;tab8.click;flt_all.click;flt_done.click;flt_active.click;flt_plan.click"/>
+      </rect>
+
+      <!-- Corner Architectural Crosshairs -->
+      <g class="tabula-crosshair" stroke="#d2dae2" stroke-width="0.9" pointer-events="none">
+        <path d="M 59,1265 L 59,1257 L 67,1257"/>
+        <path d="M 577,1257 L 585,1257 L 585,1265"/>
+        <path d="M 59,1397 L 59,1405 L 67,1405"/>
+        <path d="M 577,1405 L 585,1405 L 585,1397"/>
+      </g>
+
+      <!-- Row 1: Left Tabula Numeral (short, ~145px) vs Right Status Seal (162px) -> 195px clean gap! -->
+      <text x="72" y="1275" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="2.2" fill="#9da7b1">TABULA I  //  01</text>
+
+      <rect x="414" y="1261" width="160" height="20" fill="#1d2227" stroke="#9da7b0" stroke-width="0.8"/>
+      <circle cx="426" cy="1271" r="2.5" fill="#d2dae2" />
+      <text x="500" y="1274.5" class="mono-atelier" font-size="8.6" font-weight="700" letter-spacing="1.1" fill="#dee5ec" text-anchor="middle">SEALED · NOV MMXXVI</text>
+
+      <!-- Row 2: Monumental Serif Title -->
+      <text x="72" y="1300" class="serif-roman" font-size="15" font-weight="700" letter-spacing="1.5" fill="#eef3f7">NYC YELLOW TAXI PIPELINE &amp; IaC</text>
+
+      <!-- Row 3: Dedicated Domain Line (Zero collision!) -->
+      <text x="72" y="1316" class="mono-atelier" font-size="8.7" font-weight="600" letter-spacing="1.3" fill="#88929c">DOMAIN // DATA ENGINEERING  ·  CLOUD PROVISIONING (IaC)</text>
+      <line x1="72" y1="1324" x2="572" y2="1324" stroke="#3d444b" stroke-width="0.8"/>
+
+      <!-- Row 4 & 5: Precision Summary Copy -->
+      <text x="72" y="1343" class="mono-atelier" font-size="9.8" fill="#c7d0d8">Containerized Bronze ingestion streaming NYC Taxi Parquet &amp; zone CSVs</text>
+      <text x="72" y="1360" class="mono-atelier" font-size="9.8" fill="#c7d0d8">into PostgreSQL 17 via chunked COPY; Terraform GCS &amp; BigQuery IaC.</text>
+
+      <!-- Row 6: Recessed Brushed-Iron Stack Strip -->
+      <rect x="68" y="1374" width="508" height="24" fill="#16191c" stroke="#373e45" stroke-width="0.75"/>
+      <text x="78" y="1389.5" class="mono-atelier" font-size="8.8" font-weight="600" letter-spacing="0.7" fill="#9ea8b2">PYTHON  ·  UV  ·  POSTGRESQL 17  ·  DOCKER  ·  TERRAFORM  ·  GCP</text>
+
+      <set attributeName="opacity" to="0.22" begin="flt_active.click;flt_plan.click"/>
+      <set attributeName="opacity" to="1"    begin="flt_all.click;flt_done.click"/>
+    </g>    <g id="tab2" class="tabula-card" opacity="1">
+      <a href="https://github.com/marwan-shiha/Basic-Dockerized-Pipeline-Tool" target="_blank">
+      <rect x="610" y="1252" width="536" height="158" fill="url(#concreteTablet)"/>
+      <rect class="tabula-glint" x="610" y="1252" width="536" height="158" fill="url(#overheadArcLight)" pointer-events="none"/>
+      <rect class="tabula-bezel" x="610" y="1252" width="536" height="158" fill="none" stroke="#4d555e" stroke-width="1"/>
+      <rect x="610" y="1252" width="536" height="158" fill="none" stroke="#eef4fa" stroke-width="1.9" display="none" pointer-events="none">
+        <set attributeName="display" to="inline" begin="tab2.click"/>
+        <set attributeName="display" to="none"   begin="tab1.click;tab3.click;tab4.click;tab5.click;tab6.click;tab7.click;tab8.click;flt_all.click;flt_done.click;flt_active.click;flt_plan.click"/>
+      </rect>
+
+      <!-- Corner Architectural Crosshairs -->
+      <g class="tabula-crosshair" stroke="#d2dae2" stroke-width="0.9" pointer-events="none">
+        <path d="M 615,1265 L 615,1257 L 623,1257"/>
+        <path d="M 1133,1257 L 1141,1257 L 1141,1265"/>
+        <path d="M 615,1397 L 615,1405 L 623,1405"/>
+        <path d="M 1133,1405 L 1141,1405 L 1141,1397"/>
+      </g>
+
+      <!-- Row 1: Left Tabula Numeral (short, ~145px) vs Right Status Seal (162px) -> 195px clean gap! -->
+      <text x="628" y="1275" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="2.2" fill="#9da7b1">TABULA II  //  02</text>
+
+      <rect x="970" y="1261" width="160" height="20" fill="#1d2227" stroke="#9da7b0" stroke-width="0.8"/>
+      <circle cx="982" cy="1271" r="2.5" fill="#d2dae2" />
+      <text x="1056" y="1274.5" class="mono-atelier" font-size="8.6" font-weight="700" letter-spacing="1.1" fill="#dee5ec" text-anchor="middle">SEALED · NOV MMXXVI</text>
+
+      <!-- Row 2: Monumental Serif Title -->
+      <text x="628" y="1300" class="serif-roman" font-size="15" font-weight="700" letter-spacing="1.5" fill="#eef3f7">BASIC-DOCKERIZED-PIPELINE CLI  ↗</text>
+
+      <!-- Row 3: Dedicated Domain Line (Zero collision!) -->
+      <text x="628" y="1316" class="mono-atelier" font-size="8.7" font-weight="600" letter-spacing="1.3" fill="#88929c">DOMAIN // DATA TOOLING  ·  OPEN-SOURCE CLI ARTIFACT</text>
+      <line x1="628" y1="1324" x2="1128" y2="1324" stroke="#3d444b" stroke-width="0.8"/>
+
+      <!-- Row 4 & 5: Precision Summary Copy -->
+      <text x="628" y="1343" class="mono-atelier" font-size="9.8" fill="#c7d0d8">Cross-platform CLI ingesting local or remote CSV &amp; Parquet datasets</text>
+      <text x="628" y="1360" class="mono-atelier" font-size="9.8" fill="#c7d0d8">into Dockerized Postgres + pgAdmin with null/dup profiling &amp; cleaning.</text>
+
+      <!-- Row 6: Recessed Brushed-Iron Stack Strip -->
+      <rect x="624" y="1374" width="508" height="24" fill="#16191c" stroke="#373e45" stroke-width="0.75"/>
+      <text x="634" y="1389.5" class="mono-atelier" font-size="8.8" font-weight="600" letter-spacing="0.7" fill="#9ea8b2">PYTHON  ·  CLICK  ·  RICH  ·  PANDAS  ·  PYARROW  ·  DOCKER  ·  SQL</text>
+
+      <set attributeName="opacity" to="0.22" begin="flt_active.click;flt_plan.click"/>
+      <set attributeName="opacity" to="1"    begin="flt_all.click;flt_done.click"/>
+      </a>
+    </g>    <g id="tab3" class="tabula-card" opacity="1">
+      <rect x="54" y="1424" width="536" height="158" fill="url(#concreteTablet)"/>
+      <rect class="tabula-glint" x="54" y="1424" width="536" height="158" fill="url(#overheadArcLight)" pointer-events="none"/>
+      <rect class="tabula-bezel" x="54" y="1424" width="536" height="158" fill="none" stroke="#4d555e" stroke-width="1"/>
+      <rect x="54" y="1424" width="536" height="158" fill="none" stroke="#eef4fa" stroke-width="1.9" display="none" pointer-events="none">
+        <set attributeName="display" to="inline" begin="tab3.click"/>
+        <set attributeName="display" to="none"   begin="tab1.click;tab2.click;tab4.click;tab5.click;tab6.click;tab7.click;tab8.click;flt_all.click;flt_done.click;flt_active.click;flt_plan.click"/>
+      </rect>
+
+      <!-- Corner Architectural Crosshairs -->
+      <g class="tabula-crosshair" stroke="#d2dae2" stroke-width="0.9" pointer-events="none">
+        <path d="M 59,1437 L 59,1429 L 67,1429"/>
+        <path d="M 577,1429 L 585,1429 L 585,1437"/>
+        <path d="M 59,1569 L 59,1577 L 67,1577"/>
+        <path d="M 577,1577 L 585,1577 L 585,1569"/>
+      </g>
+
+      <!-- Row 1: Left Tabula Numeral (short, ~145px) vs Right Status Seal (162px) -> 195px clean gap! -->
+      <text x="72" y="1447" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="2.2" fill="#9da7b1">TABULA III  //  03</text>
+
+      <rect x="414" y="1433" width="160" height="20" fill="#1d2227" stroke="#9da7b0" stroke-width="0.8"/>
+      <circle cx="426" cy="1443" r="2.5" fill="#d2dae2" />
+      <text x="500" y="1446.5" class="mono-atelier" font-size="8.6" font-weight="700" letter-spacing="1.1" fill="#dee5ec" text-anchor="middle">SEALED · DEC MMXXVI</text>
+
+      <!-- Row 2: Monumental Serif Title -->
+      <text x="72" y="1472" class="serif-roman" font-size="15" font-weight="700" letter-spacing="1.5" fill="#eef3f7">IS 313 DISTRIBUTED IR SEARCH ENGINE</text>
+
+      <!-- Row 3: Dedicated Domain Line (Zero collision!) -->
+      <text x="72" y="1488" class="mono-atelier" font-size="8.7" font-weight="600" letter-spacing="1.3" fill="#88929c">DOMAIN // INFORMATION RETRIEVAL  ·  DISTRIBUTED PYSPARK</text>
+      <line x1="72" y1="1496" x2="572" y2="1496" stroke="#3d444b" stroke-width="0.8"/>
+
+      <!-- Row 4 & 5: Precision Summary Copy -->
+      <text x="72" y="1515" class="mono-atelier" font-size="9.8" fill="#c7d0d8">PySpark positional inverted index supporting exact phrase &amp; Boolean</text>
+      <text x="72" y="1532" class="mono-atelier" font-size="9.8" fill="#c7d0d8">queries, TF-IDF L2 cosine ranking &amp; automated ReportLab PDF matrices.</text>
+
+      <!-- Row 6: Recessed Brushed-Iron Stack Strip -->
+      <rect x="68" y="1546" width="508" height="24" fill="#16191c" stroke="#373e45" stroke-width="0.75"/>
+      <text x="78" y="1561.5" class="mono-atelier" font-size="8.8" font-weight="600" letter-spacing="0.7" fill="#9ea8b2">PYTHON  ·  PYSPARK  ·  TF-IDF  ·  COSINE VSM  ·  REPORTLAB</text>
+
+      <set attributeName="opacity" to="0.22" begin="flt_active.click;flt_plan.click"/>
+      <set attributeName="opacity" to="1"    begin="flt_all.click;flt_done.click"/>
+    </g>    <g id="tab4" class="tabula-card" opacity="1">
+      <rect x="610" y="1424" width="536" height="158" fill="url(#concreteTablet)"/>
+      <rect class="tabula-glint" x="610" y="1424" width="536" height="158" fill="url(#overheadArcLight)" pointer-events="none"/>
+      <rect class="tabula-bezel" x="610" y="1424" width="536" height="158" fill="none" stroke="#4d555e" stroke-width="1"/>
+      <rect x="610" y="1424" width="536" height="158" fill="none" stroke="#eef4fa" stroke-width="1.9" display="none" pointer-events="none">
+        <set attributeName="display" to="inline" begin="tab4.click"/>
+        <set attributeName="display" to="none"   begin="tab1.click;tab2.click;tab3.click;tab5.click;tab6.click;tab7.click;tab8.click;flt_all.click;flt_done.click;flt_active.click;flt_plan.click"/>
+      </rect>
+
+      <!-- Corner Architectural Crosshairs -->
+      <g class="tabula-crosshair" stroke="#d2dae2" stroke-width="0.9" pointer-events="none">
+        <path d="M 615,1437 L 615,1429 L 623,1429"/>
+        <path d="M 1133,1429 L 1141,1429 L 1141,1437"/>
+        <path d="M 615,1569 L 615,1577 L 623,1577"/>
+        <path d="M 1133,1577 L 1141,1577 L 1141,1569"/>
+      </g>
+
+      <!-- Row 1: Left Tabula Numeral (short, ~145px) vs Right Status Seal (162px) -> 195px clean gap! -->
+      <text x="628" y="1447" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="2.2" fill="#9da7b1">TABULA IV  //  04</text>
+
+      <rect x="970" y="1433" width="160" height="20" fill="#1d2227" stroke="#9da7b0" stroke-width="0.8"/>
+      <circle cx="982" cy="1443" r="2.5" fill="#d2dae2" />
+      <text x="1056" y="1446.5" class="mono-atelier" font-size="8.6" font-weight="700" letter-spacing="1.1" fill="#dee5ec" text-anchor="middle">SEALED · NOV MMXXVI</text>
+
+      <!-- Row 2: Monumental Serif Title -->
+      <text x="628" y="1472" class="serif-roman" font-size="15" font-weight="700" letter-spacing="1.5" fill="#eef3f7">GAME OF AMAZONS ADVERSARIAL AI</text>
+
+      <!-- Row 3: Dedicated Domain Line (Zero collision!) -->
+      <text x="628" y="1488" class="mono-atelier" font-size="8.7" font-weight="600" letter-spacing="1.3" fill="#88929c">DOMAIN // ARTIFICIAL INTELLIGENCE  ·  ADVERSARIAL SEARCH</text>
+      <line x1="628" y1="1496" x2="1128" y2="1496" stroke="#3d444b" stroke-width="0.8"/>
+
+      <!-- Row 4 & 5: Precision Summary Copy -->
+      <text x="628" y="1515" class="mono-atelier" font-size="9.8" fill="#c7d0d8">Adversarial agent using Alpha-Beta pruned Minimax search paired with</text>
+      <text x="628" y="1532" class="mono-atelier" font-size="9.8" fill="#c7d0d8">heuristic board evaluation of queen mobility &amp; BFS territory control.</text>
+
+      <!-- Row 6: Recessed Brushed-Iron Stack Strip -->
+      <rect x="624" y="1546" width="508" height="24" fill="#16191c" stroke="#373e45" stroke-width="0.75"/>
+      <text x="634" y="1561.5" class="mono-atelier" font-size="8.8" font-weight="600" letter-spacing="0.7" fill="#9ea8b2">PYTHON  ·  MINIMAX  ·  ALPHA-BETA PRUNING  ·  BFS  ·  JUPYTER</text>
+
+      <set attributeName="opacity" to="0.22" begin="flt_active.click;flt_plan.click"/>
+      <set attributeName="opacity" to="1"    begin="flt_all.click;flt_done.click"/>
+    </g>    <g id="tab5" class="tabula-card" opacity="1">
+      <a href="https://github.com/MoaazHF/bi-project" target="_blank">
+      <rect x="54" y="1596" width="536" height="158" fill="url(#concreteTabletActive)"/>
+      <rect class="tabula-glint" x="54" y="1596" width="536" height="158" fill="url(#overheadArcLight)" pointer-events="none"/>
+      <rect class="tabula-bezel" x="54" y="1596" width="536" height="158" fill="none" stroke="#4d555e" stroke-width="1"/>
+      <rect x="54" y="1596" width="536" height="158" fill="none" stroke="#eef4fa" stroke-width="1.9" display="none" pointer-events="none">
+        <set attributeName="display" to="inline" begin="tab5.click"/>
+        <set attributeName="display" to="none"   begin="tab1.click;tab2.click;tab3.click;tab4.click;tab6.click;tab7.click;tab8.click;flt_all.click;flt_done.click;flt_active.click;flt_plan.click"/>
+      </rect>
+
+      <!-- Corner Architectural Crosshairs -->
+      <g class="tabula-crosshair" stroke="#d2dae2" stroke-width="0.9" pointer-events="none">
+        <path d="M 59,1609 L 59,1601 L 67,1601"/>
+        <path d="M 577,1601 L 585,1601 L 585,1609"/>
+        <path d="M 59,1741 L 59,1749 L 67,1749"/>
+        <path d="M 577,1749 L 585,1749 L 585,1741"/>
+      </g>
+
+      <!-- Row 1: Left Tabula Numeral (short, ~145px) vs Right Status Seal (162px) -> 195px clean gap! -->
+      <text x="72" y="1619" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="2.2" fill="#9da7b1">TABULA V  //  05</text>
+
+      <rect x="414" y="1605" width="160" height="20" fill="#27221d" stroke="#bd9b6e" stroke-width="0.8"/>
+      <circle cx="426" cy="1615" r="2.5" fill="#d8a66c" class="forge-beacon"/>
+      <text x="500" y="1618.5" class="mono-atelier" font-size="8.6" font-weight="700" letter-spacing="1.1" fill="#e7cfb3" text-anchor="middle">IN FORGE · MMXXVI</text>
+
+      <!-- Row 2: Monumental Serif Title -->
+      <text x="72" y="1644" class="serif-roman" font-size="15" font-weight="700" letter-spacing="1.5" fill="#eef3f7">DEPOSITDW STAR SCHEMA WAREHOUSE  ↗</text>
+
+      <!-- Row 3: Dedicated Domain Line (Zero collision!) -->
+      <text x="72" y="1660" class="mono-atelier" font-size="8.7" font-weight="600" letter-spacing="1.3" fill="#88929c">DOMAIN // BUSINESS INTELLIGENCE  ·  ENTERPRISE WAREHOUSING</text>
+      <line x1="72" y1="1668" x2="572" y2="1668" stroke="#3d444b" stroke-width="0.8"/>
+
+      <!-- Row 4 & 5: Precision Summary Copy -->
+      <text x="72" y="1687" class="mono-atelier" font-size="9.8" fill="#c7d0d8">SQL Server 2022 Star Schema &amp; SSIS ETL integrating branch deposits</text>
+      <text x="72" y="1704" class="mono-atelier" font-size="9.8" fill="#c7d0d8">with 3,227 county LAUS records for Power BI lag &amp; 2027 forecasting.</text>
+
+      <!-- Row 6: Recessed Brushed-Iron Stack Strip -->
+      <rect x="68" y="1718" width="508" height="24" fill="#16191c" stroke="#373e45" stroke-width="0.75"/>
+      <text x="78" y="1733.5" class="mono-atelier" font-size="8.8" font-weight="600" letter-spacing="0.7" fill="#9ea8b2">SQL SERVER 2022  ·  SSIS  ·  STAR SCHEMA  ·  POWER BI  ·  PYTHON</text>
+
+      <set attributeName="opacity" to="0.22" begin="flt_done.click;flt_plan.click"/>
+      <set attributeName="opacity" to="1"    begin="flt_all.click;flt_active.click"/>
+      </a>
+    </g>    <g id="tab6" class="tabula-card" opacity="1">
+      <rect x="610" y="1596" width="536" height="158" fill="url(#concreteTabletActive)"/>
+      <rect class="tabula-glint" x="610" y="1596" width="536" height="158" fill="url(#overheadArcLight)" pointer-events="none"/>
+      <rect class="tabula-bezel" x="610" y="1596" width="536" height="158" fill="none" stroke="#4d555e" stroke-width="1"/>
+      <rect x="610" y="1596" width="536" height="158" fill="none" stroke="#eef4fa" stroke-width="1.9" display="none" pointer-events="none">
+        <set attributeName="display" to="inline" begin="tab6.click"/>
+        <set attributeName="display" to="none"   begin="tab1.click;tab2.click;tab3.click;tab4.click;tab5.click;tab7.click;tab8.click;flt_all.click;flt_done.click;flt_active.click;flt_plan.click"/>
+      </rect>
+
+      <!-- Corner Architectural Crosshairs -->
+      <g class="tabula-crosshair" stroke="#d2dae2" stroke-width="0.9" pointer-events="none">
+        <path d="M 615,1609 L 615,1601 L 623,1601"/>
+        <path d="M 1133,1601 L 1141,1601 L 1141,1609"/>
+        <path d="M 615,1741 L 615,1749 L 623,1749"/>
+        <path d="M 1133,1749 L 1141,1749 L 1141,1741"/>
+      </g>
+
+      <!-- Row 1: Left Tabula Numeral (short, ~145px) vs Right Status Seal (162px) -> 195px clean gap! -->
+      <text x="628" y="1619" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="2.2" fill="#9da7b1">TABULA VI  //  06</text>
+
+      <rect x="970" y="1605" width="160" height="20" fill="#27221d" stroke="#bd9b6e" stroke-width="0.8"/>
+      <circle cx="982" cy="1615" r="2.5" fill="#d8a66c" class="forge-beacon"/>
+      <text x="1056" y="1618.5" class="mono-atelier" font-size="8.6" font-weight="700" letter-spacing="1.1" fill="#e7cfb3" text-anchor="middle">IN FORGE · DEC MMXXVI</text>
+
+      <!-- Row 2: Monumental Serif Title -->
+      <text x="628" y="1644" class="serif-roman" font-size="15" font-weight="700" letter-spacing="1.5" fill="#eef3f7">FLEET TELEMETRY STREAMING STACK</text>
+
+      <!-- Row 3: Dedicated Domain Line (Zero collision!) -->
+      <text x="628" y="1660" class="mono-atelier" font-size="8.7" font-weight="600" letter-spacing="1.3" fill="#88929c">DOMAIN // BIG DATA STREAMING  ·  REAL-TIME TELEMETRY</text>
+      <line x1="628" y1="1668" x2="1128" y2="1668" stroke="#3d444b" stroke-width="0.8"/>
+
+      <!-- Row 4 & 5: Precision Summary Copy -->
+      <text x="628" y="1687" class="mono-atelier" font-size="9.8" fill="#c7d0d8">Containerized Ubuntu pipeline routing live simulated fleet telemetry</text>
+      <text x="628" y="1704" class="mono-atelier" font-size="9.8" fill="#c7d0d8">via Apache NiFi into Kafka (KRaft), Spark streaming, Postgres &amp; Grafana.</text>
+
+      <!-- Row 6: Recessed Brushed-Iron Stack Strip -->
+      <rect x="624" y="1718" width="508" height="24" fill="#16191c" stroke="#373e45" stroke-width="0.75"/>
+      <text x="634" y="1733.5" class="mono-atelier" font-size="8.8" font-weight="600" letter-spacing="0.7" fill="#9ea8b2">DOCKER COMPOSE  ·  KAFKA (KRAFT)  ·  NIFI  ·  SPARK  ·  GRAFANA</text>
+
+      <set attributeName="opacity" to="0.22" begin="flt_done.click;flt_plan.click"/>
+      <set attributeName="opacity" to="1"    begin="flt_all.click;flt_active.click"/>
+    </g>    <g id="tab7" class="tabula-card" opacity="1">
+      <rect x="54" y="1768" width="536" height="158" fill="url(#concreteTablet)"/>
+      <rect class="tabula-glint" x="54" y="1768" width="536" height="158" fill="url(#overheadArcLight)" pointer-events="none"/>
+      <rect class="tabula-bezel" x="54" y="1768" width="536" height="158" fill="none" stroke="#4d555e" stroke-width="1"/>
+      <rect x="54" y="1768" width="536" height="158" fill="none" stroke="#eef4fa" stroke-width="1.9" display="none" pointer-events="none">
+        <set attributeName="display" to="inline" begin="tab7.click"/>
+        <set attributeName="display" to="none"   begin="tab1.click;tab2.click;tab3.click;tab4.click;tab5.click;tab6.click;tab8.click;flt_all.click;flt_done.click;flt_active.click;flt_plan.click"/>
+      </rect>
+
+      <!-- Corner Architectural Crosshairs -->
+      <g class="tabula-crosshair" stroke="#d2dae2" stroke-width="0.9" pointer-events="none">
+        <path d="M 59,1781 L 59,1773 L 67,1773"/>
+        <path d="M 577,1773 L 585,1773 L 585,1781"/>
+        <path d="M 59,1913 L 59,1921 L 67,1921"/>
+        <path d="M 577,1921 L 585,1921 L 585,1913"/>
+      </g>
+
+      <!-- Row 1: Left Tabula Numeral (short, ~145px) vs Right Status Seal (162px) -> 195px clean gap! -->
+      <text x="72" y="1791" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="2.2" fill="#9da7b1">TABULA VII  //  07</text>
+
+      <rect x="414" y="1777" width="160" height="20" fill="#1c2024" stroke="#6a747d" stroke-width="0.8"/>
+      <circle cx="426" cy="1787" r="2.5" fill="#7f8992" />
+      <text x="500" y="1790.5" class="mono-atelier" font-size="8.6" font-weight="700" letter-spacing="1.1" fill="#aab4be" text-anchor="middle">HORIZON · Q1 MMXXVII</text>
+
+      <!-- Row 2: Monumental Serif Title -->
+      <text x="72" y="1816" class="serif-roman" font-size="15" font-weight="700" letter-spacing="1.5" fill="#eef3f7">DE ZOOMCAMP MODULES 2–7 &amp; CAPSTONE</text>
+
+      <!-- Row 3: Dedicated Domain Line (Zero collision!) -->
+      <text x="72" y="1832" class="mono-atelier" font-size="8.7" font-weight="600" letter-spacing="1.3" fill="#88929c">DOMAIN // MODERN DATA STACK  ·  CLOUD LAKEHOUSE &amp; STREAMING</text>
+      <line x1="72" y1="1840" x2="572" y2="1840" stroke="#3d444b" stroke-width="0.8"/>
+
+      <!-- Row 4 & 5: Precision Summary Copy -->
+      <text x="72" y="1859" class="mono-atelier" font-size="9.8" fill="#c7d0d8">End-to-end cloud curriculum: Kestra orchestration, dlt API ingestion,</text>
+      <text x="72" y="1876" class="mono-atelier" font-size="9.8" fill="#c7d0d8">partitioned BigQuery, dbt models, Bruin, Dataproc Spark &amp; Kafka/Flink.</text>
+
+      <!-- Row 6: Recessed Brushed-Iron Stack Strip -->
+      <rect x="68" y="1890" width="508" height="24" fill="#16191c" stroke="#373e45" stroke-width="0.75"/>
+      <text x="78" y="1905.5" class="mono-atelier" font-size="8.8" font-weight="600" letter-spacing="0.7" fill="#9ea8b2">KESTRA  ·  DLT  ·  BIGQUERY  ·  DBT  ·  BRUIN  ·  SPARK  ·  FLINK</text>
+
+      <set attributeName="opacity" to="0.22" begin="flt_done.click;flt_active.click"/>
+      <set attributeName="opacity" to="1"    begin="flt_all.click;flt_plan.click"/>
+    </g>    <g id="tab8" class="tabula-card" opacity="1">
+      <rect x="610" y="1768" width="536" height="158" fill="url(#concreteTablet)"/>
+      <rect class="tabula-glint" x="610" y="1768" width="536" height="158" fill="url(#overheadArcLight)" pointer-events="none"/>
+      <rect class="tabula-bezel" x="610" y="1768" width="536" height="158" fill="none" stroke="#4d555e" stroke-width="1"/>
+      <rect x="610" y="1768" width="536" height="158" fill="none" stroke="#eef4fa" stroke-width="1.9" display="none" pointer-events="none">
+        <set attributeName="display" to="inline" begin="tab8.click"/>
+        <set attributeName="display" to="none"   begin="tab1.click;tab2.click;tab3.click;tab4.click;tab5.click;tab6.click;tab7.click;flt_all.click;flt_done.click;flt_active.click;flt_plan.click"/>
+      </rect>
+
+      <!-- Corner Architectural Crosshairs -->
+      <g class="tabula-crosshair" stroke="#d2dae2" stroke-width="0.9" pointer-events="none">
+        <path d="M 615,1781 L 615,1773 L 623,1773"/>
+        <path d="M 1133,1773 L 1141,1773 L 1141,1781"/>
+        <path d="M 615,1913 L 615,1921 L 623,1921"/>
+        <path d="M 1133,1921 L 1141,1921 L 1141,1913"/>
+      </g>
+
+      <!-- Row 1: Left Tabula Numeral (short, ~145px) vs Right Status Seal (162px) -> 195px clean gap! -->
+      <text x="628" y="1791" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="2.2" fill="#9da7b1">TABULA VIII  //  08</text>
+
+      <rect x="970" y="1777" width="160" height="20" fill="#1c2024" stroke="#6a747d" stroke-width="0.8"/>
+      <circle cx="982" cy="1787" r="2.5" fill="#7f8992" />
+      <text x="1056" y="1790.5" class="mono-atelier" font-size="8.6" font-weight="700" letter-spacing="1.1" fill="#aab4be" text-anchor="middle">HORIZON · MMXXVII</text>
+
+      <!-- Row 2: Monumental Serif Title -->
+      <text x="628" y="1816" class="serif-roman" font-size="15" font-weight="700" letter-spacing="1.5" fill="#eef3f7">FINTECH REAL-TIME FRAUD PLATFORM</text>
+
+      <!-- Row 3: Dedicated Domain Line (Zero collision!) -->
+      <text x="628" y="1832" class="mono-atelier" font-size="8.7" font-weight="600" letter-spacing="1.3" fill="#88929c">DOMAIN // DATAOPS CAPSTONE  ·  FINTECH STREAMING ARCHITECTURE</text>
+      <line x1="628" y1="1840" x2="1128" y2="1840" stroke="#3d444b" stroke-width="0.8"/>
+
+      <!-- Row 4 & 5: Precision Summary Copy -->
+      <text x="628" y="1859" class="mono-atelier" font-size="9.8" fill="#c7d0d8">High-throughput transaction stream with sub-second rolling-window</text>
+      <text x="628" y="1876" class="mono-atelier" font-size="9.8" fill="#c7d0d8">fraud scoring, dual Postgres + BigQuery/dbt sinks, Terraform &amp; CI/CD.</text>
+
+      <!-- Row 6: Recessed Brushed-Iron Stack Strip -->
+      <rect x="624" y="1890" width="508" height="24" fill="#16191c" stroke="#373e45" stroke-width="0.75"/>
+      <text x="634" y="1905.5" class="mono-atelier" font-size="8.8" font-weight="600" letter-spacing="0.7" fill="#9ea8b2">KAFKA  ·  SPARK / FLINK  ·  BIGQUERY  ·  DBT  ·  TERRAFORM  ·  CI/CD</text>
+
+      <set attributeName="opacity" to="0.22" begin="flt_done.click;flt_active.click"/>
+      <set attributeName="opacity" to="1"    begin="flt_all.click;flt_plan.click"/>
+    </g>
+    <!-- Interactive Architectural Blueprint Inspector Ledger (y = 1944..2006) -->
+    <g id="codex-inspector" transform="translate(54, 1944)">
+      <rect x="0" y="0" width="1092" height="62" fill="#14171a" stroke="#4f5760" stroke-width="0.95"/>
+      <rect x="0" y="0" width="132" height="62" fill="#252a30" stroke="#4f5760" stroke-width="0.95"/>
+      <text x="66" y="27" class="mono-atelier" font-size="9.5" font-weight="700" letter-spacing="2.0" fill="#dce4ec" text-anchor="middle">ARCHITECTURAL</text>
+      <text x="66" y="43" class="mono-atelier" font-size="9.5" font-weight="700" letter-spacing="2.0" fill="#9aa4ae" text-anchor="middle">INSPECTOR</text>
+
+      <!-- Default Synthesis Inscription (Always visible in GitHub README <img>; swaps on Tabula click in SVG mode) -->
+      <g id="insp_default">
+        <text x="152" y="25" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="1.1" fill="#dce4ec">SYNTHESIS  //  REPRODUCIBLE CONTAINERIZED PIPELINES  ·  CLOUD IaC  ·  STREAMING TELEMETRY  ·  STAR-SCHEMA BI</text>
+        <text x="152" y="45" class="mono-atelier" font-size="9.4" letter-spacing="0.7" fill="#9aa4ae">INTERACTIVE SVG CODEX: SELECT ANY FILTER SEAL OR TABULA (I–VIII) ABOVE TO INSPECT DELIVERABLES &amp; PUBLIC REPOSITORIES</text>
+        <set attributeName="display" to="none"   begin="tab1.click;tab2.click;tab3.click;tab4.click;tab5.click;tab6.click;tab7.click;tab8.click"/>
+        <set attributeName="display" to="inline" begin="flt_all.click"/>
+      </g>      <g display="none">
+        <text x="152" y="25" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="1.0" fill="#eef3f7">TABULA I  //  NYC YELLOW TAXI INGESTION &amp; GCP TERRAFORM PROVISIONING (ZOOMCAMP M1)</text>
+        <text x="152" y="45" class="mono-atelier" font-size="9.4" letter-spacing="0.5" fill="#b8c2cc">DELIVERABLE: Containerized chunked COPY Parquet/CSV loader into Postgres 17 + declarative GCS data lake &amp; BigQuery IaC.</text>
+        <set attributeName="display" to="inline" begin="tab1.click"/>
+        <set attributeName="display" to="none"   begin="tab2.click;tab3.click;tab4.click;tab5.click;tab6.click;tab7.click;tab8.click;flt_all.click"/>
+      </g>      <g display="none">
+        <text x="152" y="25" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="1.0" fill="#eef3f7">TABULA II  //  BASIC-DOCKERIZED-PIPELINE-TOOL (GITHUB.COM/MARWAN-SHIHA/BASIC-DOCKERIZED-PIPELINE-TOOL)</text>
+        <text x="152" y="45" class="mono-atelier" font-size="9.4" letter-spacing="0.5" fill="#b8c2cc">DELIVERABLE: Standalone CSV/Parquet-to-Postgres CLI with null/duplicate audit, interactive transforms, auto Docker Compose &amp; Rich loader.</text>
+        <set attributeName="display" to="inline" begin="tab2.click"/>
+        <set attributeName="display" to="none"   begin="tab1.click;tab3.click;tab4.click;tab5.click;tab6.click;tab7.click;tab8.click;flt_all.click"/>
+      </g>      <g display="none">
+        <text x="152" y="25" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="1.0" fill="#eef3f7">TABULA III  //  IS 313 PYSPARK POSITIONAL INVERTED INDEX &amp; VECTOR SPACE RANKER</text>
+        <text x="152" y="45" class="mono-atelier" font-size="9.4" letter-spacing="0.5" fill="#b8c2cc">DELIVERABLE: Exact phrase + Boolean (AND / AND NOT) query engine, wTF-IDF L2 cosine scorer &amp; programmatic ReportLab PDF defense guide.</text>
+        <set attributeName="display" to="inline" begin="tab3.click"/>
+        <set attributeName="display" to="none"   begin="tab1.click;tab2.click;tab4.click;tab5.click;tab6.click;tab7.click;tab8.click;flt_all.click"/>
+      </g>      <g display="none">
+        <text x="152" y="25" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="1.0" fill="#eef3f7">TABULA IV  //  GAME OF AMAZONS INTELLIGENT ADVERSARIAL SEARCH ENGINE</text>
+        <text x="152" y="45" class="mono-atelier" font-size="9.4" letter-spacing="0.5" fill="#b8c2cc">DELIVERABLE: Alpha-Beta pruned Minimax loop scoring legal queen trajectory mobility &amp; shortest-path BFS territory ownership.</text>
+        <set attributeName="display" to="inline" begin="tab4.click"/>
+        <set attributeName="display" to="none"   begin="tab1.click;tab2.click;tab3.click;tab5.click;tab6.click;tab7.click;tab8.click;flt_all.click"/>
+      </g>      <g display="none">
+        <text x="152" y="25" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="1.0" fill="#eef3f7">TABULA V  //  DEPOSITDW ENTERPRISE STAR SCHEMA &amp; SSIS ETL PIPELINE (MOAAZHF/BI-PROJECT)</text>
+        <text x="152" y="45" class="mono-atelier" font-size="9.4" letter-spacing="0.5" fill="#b8c2cc">DELIVERABLE: stg_sod/stg_laus FIPS staging, ETL_Rejects routing, conformed dimensions, FactBranchDeposit &amp; lagged Power BI forecasts.</text>
+        <set attributeName="display" to="inline" begin="tab5.click"/>
+        <set attributeName="display" to="none"   begin="tab1.click;tab2.click;tab3.click;tab4.click;tab6.click;tab7.click;tab8.click;flt_all.click"/>
+      </g>      <g display="none">
+        <text x="152" y="25" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="1.0" fill="#eef3f7">TABULA VI  //  CONTAINERIZED BIG DATA FLEET TELEMETRY STREAMING ARCHITECTURE</text>
+        <text x="152" y="45" class="mono-atelier" font-size="9.4" letter-spacing="0.5" fill="#b8c2cc">DELIVERABLE: Live NiFi ingestion into ZooKeeper-less Kafka KRaft topics, Spark structured stream processing, Postgres &amp; Grafana.</text>
+        <set attributeName="display" to="inline" begin="tab6.click"/>
+        <set attributeName="display" to="none"   begin="tab1.click;tab2.click;tab3.click;tab4.click;tab5.click;tab7.click;tab8.click;flt_all.click"/>
+      </g>      <g display="none">
+        <text x="152" y="25" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="1.0" fill="#eef3f7">TABULA VII  //  CLOUD-NATIVE ELT, ANALYTICS ENGINEERING &amp; STREAMING CAPSTONE</text>
+        <text x="152" y="45" class="mono-atelier" font-size="9.4" letter-spacing="0.5" fill="#b8c2cc">ROADMAP: Kestra workflows, incremental dlt API ingestion, partitioned/clustered BigQuery, dbt transformations, Bruin &amp; Apache Flink.</text>
+        <set attributeName="display" to="inline" begin="tab7.click"/>
+        <set attributeName="display" to="none"   begin="tab1.click;tab2.click;tab3.click;tab4.click;tab5.click;tab6.click;tab8.click;flt_all.click"/>
+      </g>      <g display="none">
+        <text x="152" y="25" class="mono-atelier" font-size="9.8" font-weight="700" letter-spacing="1.0" fill="#eef3f7">TABULA VIII  //  FINTECH SUB-SECOND VELOCITY FRAUD DETECTION &amp; DATAOPS PLATFORM</text>
+        <text x="152" y="45" class="mono-atelier" font-size="9.4" letter-spacing="0.5" fill="#b8c2cc">ROADMAP: Synthetic high-TPS generator, rolling-window fraud scoring, dual operational Postgres + BigQuery/dbt lakehouse &amp; 100% IaC.</text>
+        <set attributeName="display" to="inline" begin="tab8.click"/>
+        <set attributeName="display" to="none"   begin="tab1.click;tab2.click;tab3.click;tab4.click;tab5.click;tab6.click;tab7.click;flt_all.click"/>
+      </g>    </g>
+  </g>
+
+  <!-- ==================================================================== -->
+  <!-- CHAMBER V: COLOPHON & ARCHITECTURAL KEYSTONE (y = 2046..2124)        -->
+  <!-- ==================================================================== -->
+  <g id="chamber-colophon">
+    <rect x="34" y="2048" width="1132" height="74" fill="#202428" stroke="#454c54" stroke-width="1"/>
+    <rect x="34" y="2048" width="1132" height="74" fill="#ffffff" filter="url(#concreteGrain)" opacity="0.45"/>
+
+    <text x="58" y="2081" class="serif-roman" font-size="13.5" font-weight="700" letter-spacing="3.2" fill="#dce3ea">MARWAN IBRAHIM</text>
+    <text x="58" y="2102" class="mono-atelier" font-size="9.5" letter-spacing="2.0" fill="#8f98a1">CAIRO, EGYPT   ·   DATA &amp; CLOUD ARCHITECTURE</text>
+
+    <g transform="translate(600, 2085)">
+      <line x1="-238" y1="0" x2="-198" y2="0" stroke="#565f68" stroke-width="0.9"/>
+      <polygon points="-186,-4 -178,0 -186,4 -194,0" fill="#8f98a1"/>
+      <text x="0" y="4" class="serif-roman" font-size="11.2" font-weight="600" letter-spacing="4.0" fill="#c8d0d8" text-anchor="middle">STRUCTURA · FLUXUS · PERENNITAS</text>
+      <polygon points="186,-4 194,0 186,4 178,0" fill="#8f98a1"/>
+      <line x1="198" y1="0" x2="238" y2="0" stroke="#565f68" stroke-width="0.9"/>
+    </g>
+
+    <a href="mailto:marwan.ibrahim.ali.shiha@gmail.com" target="_blank" class="dispatch-link">
+      <text x="1142" y="2080" class="mono-atelier" font-size="9.8" font-weight="600" letter-spacing="1.3" fill="#d2dae2" text-anchor="end">MARWAN.IBRAHIM.ALI.SHIHA@GMAIL.COM  ↗</text>
+    </a>
+    <a href="https://github.com/marwan-shiha" target="_blank" class="dispatch-link">
+      <text x="1142" y="2101" class="mono-atelier" font-size="9.5" letter-spacing="1.8" fill="#9099a2" text-anchor="end">GITHUB.COM/MARWAN-SHIHA  ·  MMXXVI</text>
+    </a>
+  </g>
+</svg>

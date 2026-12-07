@@ -1,19 +1,7 @@
-# MARWAN IBRAHIM
-`DATA ENGINEERING` · `CLOUD INFRASTRUCTURE`
+<div align="center">
+  <img src="./marwan-shiha.svg" width="100%" alt="MARWAN IBRAHIM — Data Engineering & Cloud Infrastructure Architectural Codex" />
+</div>
 
-Cairo, Egypt | [Email](mailto:marwan.ibrahim.ali.shiha@gmail.com)
-
----
-
-### 01 / OVERVIEW
-Building reproducible data pipelines, containerized ingestion workflows, and analytical databases. Currently focused on DataOps, cloud provisioning, and FinTech data architecture.
-
----
-
-### 02 / TECHNICAL STACK
-
-```text
-LANGUAGES       Python, SQL, Bash
-DATA & DB       PostgreSQL, Oracle, BigQuery, Pandas, PyArrow, SQLAlchemy
-INFRASTRUCTURE  Docker, Terraform, GCP, Linux (Ubuntu), Git
-TOOLING         uv, pgAdmin, VS Code
+<div align="center">
+  <a href="https://github.com/marwan-shiha/Basic-Dockerized-Pipeline-Tool"><img src="./assets/plaque-pipeline.svg" width="32.8%" alt="Basic-Dockerized-Pipeline-Tool — Open Source CLI Repository" /></a>&nbsp;<a href="https://github.com/MoaazHF/bi-project"><img src="./assets/plaque-warehouse.svg" width="32.8%" alt="DepositDW — Star Schema Data Warehouse & SSIS BI" /></a>&nbsp;<a href="mailto:marwan.ibrahim.ali.shiha@gmail.com"><img src="./assets/plaque-dispatch.svg" width="32.8%" alt="Direct Email Dispatch — marwan.ibrahim.ali.shiha@gmail.com" /></a>
+</div>
