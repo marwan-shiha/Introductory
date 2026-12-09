@@ -1,524 +1,550 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-     viewBox="0 0 1200 2440" width="1200" height="2440" role="img"
+     viewBox="0 0 1200 4072" width="1200" height="4072" role="img"
      aria-labelledby="portfolioTitle portfolioDesc">
   <title id="portfolioTitle">MARWAN IBRAHIM — Data Engineering &amp; Cloud Infrastructure Portfolio</title>
-  <desc id="portfolioDesc">Minimalist two-tone concrete and brushed metal animated portfolio for Marwan Ibrahim (marwan-shiha), Cairo, Egypt.</desc>
+  <desc id="portfolioDesc">Clean minimalist matte dark portfolio for Marwan Ibrahim (marwan-shiha), Data Engineer in Cairo, Egypt — showcasing capabilities, skill sets, architecture, and completed engineering projects.</desc>
 
   <defs>
     <style type="text/css"><![CDATA[
       .roman {
-        font-family: 'Palatino Linotype', 'Palatino', 'Book Antiqua', 'Cormorant Garamond', 'Garamond', Georgia, serif;
+        font-family: 'Palatino Linotype', 'Palatino', 'Book Antiqua', 'Cormorant Garamond', Georgia, serif;
+      }
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
       }
       .mono {
-        font-family: 'Cascadia Mono', 'Consolas', 'SFMono-Regular', 'Liberation Mono', 'Courier New', monospace;
+        font-family: 'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
       }
 
-      /* Subtle hover polish when viewed directly as SVG */
-      .work-card .card-frame {
-        stroke-opacity: 0.22;
-        transition: stroke-opacity 0.3s ease;
+      /* Subtle hover highlight when viewed directly */
+      .card-hover .card-box {
+        transition: stroke 0.25s ease;
       }
-      .work-card:hover .card-frame {
-        stroke-opacity: 0.78;
-      }
-
-      /* ================================================================== */
-      /* AUTONOMOUS ANIMATIONS (100% LIVE IN GITHUB README <img>)           */
-      /* Every keyframe starts & ends in a complete, legible resting state! */
-      /* ================================================================== */
-
-      /* 1. Volumetric Fog Drift */
-      @keyframes fogDriftRight {
-        0%   { transform: translate(-48px, 0px);  opacity: 0.32; }
-        50%  { transform: translate(52px, -8px);  opacity: 0.54; }
-        100% { transform: translate(-48px, 0px);  opacity: 0.32; }
-      }
-      @keyframes fogDriftLeft {
-        0%   { transform: translate(54px, 0px);   opacity: 0.26; }
-        50%  { transform: translate(-46px, 10px); opacity: 0.46; }
-        100% { transform: translate(54px, 0px);   opacity: 0.26; }
+      .card-hover:hover .card-box {
+        stroke: #586068;
       }
 
-      /* 2. Slow Brushed-Metal Specular Light Sweep */
-      @keyframes metalGlint {
-        0%   { transform: translateX(-520px); opacity: 0; }
-        15%  { opacity: 0.20; }
-        45%  { transform: translateX(1320px); opacity: 0.16; }
-        60%  { opacity: 0; }
-        100% { transform: translateX(1320px); opacity: 0; }
-      }
-
-      /* 3. Divider Light Runner */
-      @keyframes ruleFlow {
-        0%   { stroke-dashoffset: 980; }
-        100% { stroke-dashoffset: 0; }
-      }
-
-      /* 4. Staggered Stack Pillar Spotlight Breathing */
-      @keyframes pillarGlow {
-        0%, 100% { opacity: 0.68; }
-        25%      { opacity: 1.0; }
-        55%      { opacity: 0.68; }
-      }
-
-      /* 5. Synchronized 5-Stage Pipeline Node Illumination (10s cycle) */
-      @keyframes stagePulse1 {
-        0%, 16%  { stroke-opacity: 0.95; fill-opacity: 0.11; }
-        24%, 100%{ stroke-opacity: 0.26; fill-opacity: 0.025; }
-      }
-      @keyframes stagePulse2 {
-        0%, 16%  { stroke-opacity: 0.26; fill-opacity: 0.025; }
-        22%, 36% { stroke-opacity: 0.95; fill-opacity: 0.11; }
-        44%, 100%{ stroke-opacity: 0.26; fill-opacity: 0.025; }
-      }
-      @keyframes stagePulse3 {
-        0%, 36%  { stroke-opacity: 0.26; fill-opacity: 0.025; }
-        42%, 56% { stroke-opacity: 0.95; fill-opacity: 0.11; }
-        64%, 100%{ stroke-opacity: 0.26; fill-opacity: 0.025; }
-      }
-      @keyframes stagePulse4 {
-        0%, 56%  { stroke-opacity: 0.26; fill-opacity: 0.025; }
-        62%, 76% { stroke-opacity: 0.95; fill-opacity: 0.11; }
-        84%, 100%{ stroke-opacity: 0.26; fill-opacity: 0.025; }
-      }
-      @keyframes stagePulse5 {
-        0%, 76%  { stroke-opacity: 0.26; fill-opacity: 0.025; }
-        82%, 96% { stroke-opacity: 0.95; fill-opacity: 0.11; }
-        100%     { stroke-opacity: 0.26; fill-opacity: 0.025; }
-      }
-
-      /* 6. Flowing Conduit & Horizon Dashes + Active Beacon */
-      @keyframes conduitDash {
+      /* Single minimal, functional animation for the pipeline flow */
+      @keyframes conduitFlow {
         0%   { stroke-dashoffset: 48; }
         100% { stroke-dashoffset: 0; }
       }
-      @keyframes beaconBreathe {
-        0%, 100% { opacity: 0.32; transform: scale(0.92); }
-        50%      { opacity: 1.0;  transform: scale(1.08); }
+      .pipe-dash {
+        animation: conduitFlow 3.2s linear infinite;
       }
-      @keyframes ringExpand {
-        0%   { r: 3;  opacity: 0.75; }
-        100% { r: 10; opacity: 0; }
-      }
-
-      .fog-a      { animation: fogDriftRight 26s ease-in-out infinite; }
-      .fog-b      { animation: fogDriftLeft  34s ease-in-out infinite; }
-      .glint-beam { animation: metalGlint    16s ease-in-out infinite; }
-      .rule-pulse-1 { animation: ruleFlow 12s linear 0s infinite; }
-      .rule-pulse-2 { animation: ruleFlow 12s linear 3s infinite; }
-      .rule-pulse-3 { animation: ruleFlow 12s linear 6s infinite; }
-      .rule-pulse-4 { animation: ruleFlow 12s linear 9s infinite; }
-      .pipe-dash  { animation: conduitDash   2.8s linear infinite; }
-      .slow-dash  { animation: conduitDash   6.5s linear infinite; }
-      .beacon-dot { animation: beaconBreathe 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-
-      .pillar-1 { animation: pillarGlow 10s ease-in-out 0.0s infinite; }
-      .pillar-2 { animation: pillarGlow 10s ease-in-out 2.5s infinite; }
-      .pillar-3 { animation: pillarGlow 10s ease-in-out 5.0s infinite; }
-      .pillar-4 { animation: pillarGlow 10s ease-in-out 7.5s infinite; }
-
-      .p-node-1 { animation: stagePulse1 10s ease-in-out infinite; }
-      .p-node-2 { animation: stagePulse2 10s ease-in-out infinite; }
-      .p-node-3 { animation: stagePulse3 10s ease-in-out infinite; }
-      .p-node-4 { animation: stagePulse4 10s ease-in-out infinite; }
-      .p-node-5 { animation: stagePulse5 10s ease-in-out infinite; }
     ]]></style>
 
-    <!-- Tone 1: Softened Dark Cast Concrete & Brushed Pewter (0% Saturation) -->
-    <linearGradient id="concretePewter" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%"   stop-color="#414345"/>
-      <stop offset="32%"  stop-color="#3A3C3E"/>
-      <stop offset="68%"  stop-color="#343638"/>
-      <stop offset="100%" stop-color="#2E3032"/>
-    </linearGradient>
-
-    <!-- Overhead Brushed Sheet-Metal Reflection Arc -->
-    <linearGradient id="metalArc" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%"   stop-color="#E2E4E3" stop-opacity="0"/>
-      <stop offset="28%"  stop-color="#E2E4E3" stop-opacity="0.11"/>
-      <stop offset="52%"  stop-color="#E2E4E3" stop-opacity="0.19"/>
-      <stop offset="76%"  stop-color="#E2E4E3" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#E2E4E3" stop-opacity="0"/>
-    </linearGradient>
-
-    <!-- Diagonal Moving Light Glint -->
-    <linearGradient id="glintGrad" x1="0%" y1="0%" x2="100%" y2="15%">
-      <stop offset="0%"   stop-color="#E2E4E3" stop-opacity="0"/>
-      <stop offset="50%"  stop-color="#E2E4E3" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#E2E4E3" stop-opacity="0"/>
-    </linearGradient>
-
-    <!-- Volumetric Monochromatic Mist Cloud -->
-    <radialGradient id="mistCloud" cx="50%" cy="50%" r="50%">
-      <stop offset="0%"   stop-color="#E2E4E3" stop-opacity="0.22"/>
-      <stop offset="52%"  stop-color="#E2E4E3" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#E2E4E3" stop-opacity="0"/>
-    </radialGradient>
-
-    <!-- Surface Filters (Applied ONLY to background rects, keeping text razor-sharp) -->
-    <filter id="stoneGrain" x="0%" y="0%" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.70" numOctaves="3" seed="19" result="n"/>
-      <feColorMatrix type="matrix" values="
-        0 0 0 0 0.89
-        0 0 0 0 0.90
-        0 0 0 0 0.90
-        0 0 0 0.038 0" in="n" result="g"/>
-      <feComposite in="g" in2="SourceGraphic" operator="in"/>
-    </filter>
-
-    <filter id="brushGrain" x="0%" y="0%" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.005 0.46" numOctaves="2" seed="7" result="b"/>
-      <feColorMatrix type="matrix" values="
-        0 0 0 0 0.90
-        0 0 0 0 0.91
-        0 0 0 0 0.91
-        0 0 0 0.044 0" in="b" result="s"/>
-      <feComposite in="s" in2="SourceGraphic" operator="in"/>
-    </filter>
-
-    <filter id="softSheen" x="-10%" y="-40%" width="120%" height="180%">
-      <feGaussianBlur stdDeviation="11"/>
-    </filter>
-
-    <filter id="softMist" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="28"/>
-    </filter>
-
     <clipPath id="canvasClip">
-      <rect x="0" y="0" width="1200" height="2440"/>
+      <rect x="0" y="0" width="1200" height="4072" rx="6"/>
     </clipPath>
   </defs>
 
   <!-- ==================================================================== -->
-  <!-- CONCRETE & BRUSHED PEWTER MONOLITH BACKGROUND                        -->
+  <!-- CLEAN MATTE BACKGROUND (Zero Metallic Texture, Zero Glare/Fog)       -->
   <!-- ==================================================================== -->
   <g clip-path="url(#canvasClip)">
-    <rect x="0" y="0" width="1200" height="2440" fill="url(#concretePewter)"/>
-    <rect x="0" y="0" width="1200" height="2440" fill="#E2E4E3" filter="url(#brushGrain)" pointer-events="none"/>
-    <rect x="0" y="0" width="1200" height="2440" fill="#E2E4E3" filter="url(#stoneGrain)" pointer-events="none"/>
-
-    <!-- Overhead Studio Brushed-Metal Reflection Arcs -->
-    <path d="M -40,34 Q 600,92 1240,30 L 1240,62 Q 600,120 -40,66 Z" fill="url(#metalArc)" filter="url(#softSheen)" pointer-events="none"/>
-    <path d="M -40,1010 Q 600,1055 1240,1006 L 1240,1028 Q 600,1074 -40,1030 Z" fill="url(#metalArc)" opacity="0.65" filter="url(#softSheen)" pointer-events="none"/>
-
-    <!-- Slow Diagonal Brushed-Metal Specular Glint Sweep -->
-    <polygon class="glint-beam" points="-180,0 -40,0 220,620 80,620" fill="url(#glintGrad)" pointer-events="none"/>
-
-    <!-- Multi-Zone Drifting Volumetric Fog Veils -->
-    <g class="fog-a" filter="url(#softMist)" pointer-events="none">
-      <ellipse cx="320" cy="240"  rx="440" ry="135" fill="url(#mistCloud)"/>
-      <ellipse cx="860" cy="1220" rx="460" ry="140" fill="url(#mistCloud)"/>
-      <ellipse cx="380" cy="2180" rx="440" ry="130" fill="url(#mistCloud)"/>
-    </g>
-    <g class="fog-b" filter="url(#softMist)" pointer-events="none">
-      <ellipse cx="880" cy="460"  rx="420" ry="125" fill="url(#mistCloud)"/>
-      <ellipse cx="300" cy="1660" rx="450" ry="140" fill="url(#mistCloud)"/>
-    </g>
-
-    <!-- Single Whisper-Thin Architectural Perimeter Frame -->
-    <rect x="36" y="36" width="1128" height="2368" fill="none" stroke="#E2E4E3" stroke-width="0.75" stroke-opacity="0.22"/>
+    <rect x="0" y="0" width="1200" height="4072" fill="#16181A"/>
+    <rect x="28" y="28" width="1144" height="4016" rx="4" fill="none" stroke="#2A2E33" stroke-width="1"/>
   </g>
 
   <!-- ==================================================================== -->
-  <!-- ZONE I: HERO MONUMENT (y = 96..520 — Spacious, Calm, Editorial)      -->
+  <!-- HERO SECTION (y = 76..496)                                           -->
   <!-- ==================================================================== -->
   <g id="zone-hero">
-    <!-- Minimal Top Coordinates & Live Pulse Beacon -->
-    <text x="116" y="102" class="mono" font-size="10" letter-spacing="3.2" fill="#E2E4E3" fill-opacity="0.52">MARWAN-SHIHA  //  PORTFOLIO</text>
+    <!-- Top Coordinates -->
+    <text x="80" y="96" class="mono" font-size="13" letter-spacing="2.4" fill="#8E9593">MARWAN-SHIHA  //  PORTFOLIO</text>
+    <text x="1120" y="96" class="mono" font-size="13" letter-spacing="2.2" fill="#A4ACA9" text-anchor="end">CAIRO, EGYPT</text>
 
-    <g transform="translate(1084, 98)">
-      <circle cx="-132" cy="-3.5" r="2.6" fill="#E2E4E3" class="beacon-dot"/>
-      <circle cx="-132" cy="-3.5" r="3" fill="none" stroke="#E2E4E3" stroke-width="0.7">
-        <animate attributeName="r" values="3;10" dur="3.2s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.65;0" dur="3.2s" repeatCount="indefinite"/>
-      </circle>
-      <text x="0" y="0" class="mono" font-size="10" letter-spacing="2.8" fill="#E2E4E3" fill-opacity="0.56" text-anchor="end">CAIRO, EGYPT</text>
+    <!-- Main Name -->
+    <text x="80" y="202" class="roman" font-size="68" letter-spacing="9" fill="#F2F4F3">MARWAN IBRAHIM</text>
+
+    <!-- Role Subtitle -->
+    <text x="82" y="252" class="mono" font-size="15.5" letter-spacing="3.2" fill="#B8BFBD">DATA ENGINEERING   ·   CLOUD INFRASTRUCTURE   ·   DATAOPS</text>
+
+    <!-- Clear Editorial Bio -->
+    <text x="80" y="320" class="sans" font-size="21" fill="#D5DADA">I design and build reproducible data pipelines, containerized ETL &amp; streaming</text>
+    <text x="80" y="354" class="sans" font-size="21" fill="#D5DADA">systems, analytical data warehouses, and Infrastructure as Code — turning raw</text>
+    <text x="80" y="388" class="sans" font-size="21" fill="#D5DADA">datasets into reliable, production-ready platforms for analytics and FinTech.</text>
+
+    <!-- Contact & Status Row -->
+    <text x="80" y="448" class="mono" font-size="13" letter-spacing="1.4" fill="#8E9593">MARWAN.IBRAHIM.ALI.SHIHA@GMAIL.COM   ·   GITHUB.COM/MARWAN-SHIHA</text>
+
+    <g transform="translate(820, 427)">
+      <rect x="0" y="0" width="300" height="30" rx="15" fill="#1D2320" stroke="#365947" stroke-width="1"/>
+      <circle cx="18" cy="15" r="3.5" fill="#7BBF99"/>
+      <text x="32" y="19.5" class="mono" font-size="11.5" letter-spacing="1.2" fill="#B9DAC7">OPEN TO DATA ENGINEERING ROLES</text>
     </g>
 
-    <!-- Monumental Roman Serif Inscription -->
-    <text x="116" y="242" class="roman" font-size="56" letter-spacing="13" fill="#E2E4E3">MARWAN IBRAHIM</text>
-
-    <!-- Clean Discipline Line -->
-    <text x="120" y="294" class="mono" font-size="11.5" letter-spacing="4.6" fill="#E2E4E3" fill-opacity="0.76">DATA ENGINEERING   —   CLOUD INFRASTRUCTURE</text>
-
-    <!-- Spacious Two-Line Editorial Statement -->
-    <text x="120" y="382" class="roman" font-size="21" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.88">Building reproducible data pipelines, containerized ingestion workflows,</text>
-    <text x="120" y="414" class="roman" font-size="21" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.88">and analytical databases — focused on DataOps, Cloud IaC, and FinTech.</text>
-
-    <text x="120" y="464" class="mono" font-size="10.2" letter-spacing="2.2" fill="#E2E4E3" fill-opacity="0.50">MARWAN.IBRAHIM.ALI.SHIHA@GMAIL.COM</text>
-
-    <!-- Animated Living Architectural Horizon Divider -->
-    <line x1="116" y1="536" x2="1084" y2="536" stroke="#E2E4E3" stroke-width="0.7" stroke-opacity="0.20"/>
-    <line class="rule-pulse-1" x1="116" y1="536" x2="1084" y2="536" stroke="#E2E4E3" stroke-width="1.1" stroke-opacity="0.62" stroke-dasharray="110 870"/>
+    <line x1="80" y1="496" x2="1120" y2="496" stroke="#2B2F34" stroke-width="1"/>
   </g>
 
   <!-- ==================================================================== -->
-  <!-- ZONE II: TECHNICAL ARSENAL (y = 608..930 — 4 Simple Breathing Columns)-->
+  <!-- 01 / WHAT I DO (y = 548..1104)                                       -->
   <!-- ==================================================================== -->
-  <g id="zone-stack">
-    <text x="116"  y="612" class="mono" font-size="10" letter-spacing="3.6" fill="#E2E4E3" fill-opacity="0.48">01  /  ARSENAL</text>
-    <text x="1084" y="612" class="mono" font-size="10" letter-spacing="2.6" fill="#E2E4E3" fill-opacity="0.38" text-anchor="end">CORE INFRASTRUCTURE</text>
+  <g id="zone-what-i-do">
+    <text x="80"   y="554" class="mono" font-size="13" letter-spacing="3" fill="#8E9593">01  /  WHAT I DO</text>
+    <text x="1120" y="554" class="mono" font-size="13" letter-spacing="2.2" fill="#6F7674" text-anchor="end">CORE PRACTICE</text>
+    <text x="80"   y="600" class="roman" font-size="30" letter-spacing="1.2" fill="#F0F2F1">End-to-End Data Systems &amp; Infrastructure</text>
 
-    <!-- Pillar 1 -->
-    <g class="pillar-1" transform="translate(116, 672)">
-      <text x="0" y="0" class="roman" font-size="16" letter-spacing="2.8" fill="#E2E4E3">LANGUAGES</text>
-      <line x1="0" y1="18" x2="196" y2="18" stroke="#E2E4E3" stroke-width="0.65" stroke-opacity="0.28"/>
-      <g class="mono" font-size="11" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.82">
-        <text x="0" y="52">PYTHON</text>
-        <text x="0" y="82">SQL</text>
-        <text x="0" y="112">BASH</text>
-        <text x="0" y="142" fill-opacity="0.54">UV  ·  CLICK  ·  RICH</text>
-      </g>
+    <!-- Practice Card 1 -->
+    <g transform="translate(80, 636)">
+      <rect x="0" y="0" width="504" height="196" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="28" y="34" class="mono" font-size="12" letter-spacing="2" fill="#8E9593">01  /  INGESTION &amp; ETL</text>
+      <text x="28" y="70" class="roman" font-size="22" letter-spacing="0.8" fill="#F0F2F1">Data Pipeline Engineering</text>
+      <text x="28" y="102" class="sans" font-size="14.5" fill="#BFC5C3">Designing automated batch and streaming ETL/ELT workflows</text>
+      <text x="28" y="124" class="sans" font-size="14.5" fill="#BFC5C3">that extract CSV, Parquet, and event feeds with built-in</text>
+      <text x="28" y="146" class="sans" font-size="14.5" fill="#BFC5C3">profiling, cleaning, schema validation, and chunked loading.</text>
+      <text x="28" y="176" class="mono" font-size="11.5" letter-spacing="1.2" fill="#88908E">PYTHON  ·  PANDAS  ·  PYARROW  ·  DBT  ·  DLT</text>
     </g>
 
-    <!-- Pillar 2 -->
-    <g class="pillar-2" transform="translate(366, 672)">
-      <text x="0" y="0" class="roman" font-size="16" letter-spacing="2.8" fill="#E2E4E3">DATA &amp; STORAGE</text>
-      <line x1="0" y1="18" x2="196" y2="18" stroke="#E2E4E3" stroke-width="0.65" stroke-opacity="0.28"/>
-      <g class="mono" font-size="11" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.82">
-        <text x="0" y="52">POSTGRESQL 17</text>
-        <text x="0" y="82">SQL SERVER 2022</text>
-        <text x="0" y="112">BIGQUERY  ·  ORACLE</text>
-        <text x="0" y="142" fill-opacity="0.54">PANDAS  ·  PYARROW</text>
-      </g>
+    <!-- Practice Card 2 -->
+    <g transform="translate(616, 636)">
+      <rect x="0" y="0" width="504" height="196" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="28" y="34" class="mono" font-size="12" letter-spacing="2" fill="#8E9593">02  /  MODELING &amp; ANALYTICS</text>
+      <text x="28" y="70" class="roman" font-size="22" letter-spacing="0.8" fill="#F0F2F1">Data Warehousing &amp; BI</text>
+      <text x="28" y="102" class="sans" font-size="14.5" fill="#BFC5C3">Architecting dimensional Star Schemas and curated analytical</text>
+      <text x="28" y="124" class="sans" font-size="14.5" fill="#BFC5C3">tables across PostgreSQL, SQL Server, BigQuery, and Oracle</text>
+      <text x="28" y="146" class="sans" font-size="14.5" fill="#BFC5C3">to power accurate forecasting and executive reporting.</text>
+      <text x="28" y="176" class="mono" font-size="11.5" letter-spacing="1.2" fill="#88908E">STAR SCHEMA  ·  SQL SERVER  ·  BIGQUERY  ·  POWER BI</text>
     </g>
 
-    <!-- Pillar 3 -->
-    <g class="pillar-3" transform="translate(616, 672)">
-      <text x="0" y="0" class="roman" font-size="16" letter-spacing="2.8" fill="#E2E4E3">STREAMING &amp; ETL</text>
-      <line x1="0" y1="18" x2="196" y2="18" stroke="#E2E4E3" stroke-width="0.65" stroke-opacity="0.28"/>
-      <g class="mono" font-size="11" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.82">
-        <text x="0" y="52">APACHE KAFKA</text>
-        <text x="0" y="82">SPARK  ·  PYSPARK</text>
-        <text x="0" y="112">APACHE NIFI  ·  SSIS</text>
-        <text x="0" y="142" fill-opacity="0.54">DBT  ·  FLINK  ·  KESTRA</text>
-      </g>
+    <!-- Practice Card 3 -->
+    <g transform="translate(80, 860)">
+      <rect x="0" y="0" width="504" height="196" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="28" y="34" class="mono" font-size="12" letter-spacing="2" fill="#8E9593">03  /  CLOUD &amp; DATAOPS</text>
+      <text x="28" y="70" class="roman" font-size="22" letter-spacing="0.8" fill="#F0F2F1">Cloud &amp; Infrastructure as Code</text>
+      <text x="28" y="102" class="sans" font-size="14.5" fill="#BFC5C3">Provisioning reproducible cloud storage, warehouses, and</text>
+      <text x="28" y="124" class="sans" font-size="14.5" fill="#BFC5C3">multi-service containerized environments using Terraform,</text>
+      <text x="28" y="146" class="sans" font-size="14.5" fill="#BFC5C3">Docker Compose, Ubuntu Linux, and automated CI/CD.</text>
+      <text x="28" y="176" class="mono" font-size="11.5" letter-spacing="1.2" fill="#88908E">TERRAFORM  ·  DOCKER  ·  GCP  ·  LINUX  ·  CI/CD</text>
     </g>
 
-    <!-- Pillar 4 -->
-    <g class="pillar-4" transform="translate(866, 672)">
-      <text x="0" y="0" class="roman" font-size="16" letter-spacing="2.8" fill="#E2E4E3">CLOUD &amp; OPS</text>
-      <line x1="0" y1="18" x2="218" y2="18" stroke="#E2E4E3" stroke-width="0.65" stroke-opacity="0.28"/>
-      <g class="mono" font-size="11" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.82">
-        <text x="0" y="52">DOCKER &amp; COMPOSE</text>
-        <text x="0" y="82">TERRAFORM (IaC)</text>
-        <text x="0" y="112">GOOGLE CLOUD  ·  LINUX</text>
-        <text x="0" y="142" fill-opacity="0.54">POWER BI  ·  GRAFANA</text>
-      </g>
+    <!-- Practice Card 4 -->
+    <g transform="translate(616, 860)">
+      <rect x="0" y="0" width="504" height="196" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="28" y="34" class="mono" font-size="12" letter-spacing="2" fill="#8E9593">04  /  STREAMING &amp; TOOLING</text>
+      <text x="28" y="70" class="roman" font-size="22" letter-spacing="0.8" fill="#F0F2F1">Real-Time Streaming &amp; CLIs</text>
+      <text x="28" y="102" class="sans" font-size="14.5" fill="#BFC5C3">Building low-latency telemetry and fraud-scoring event</text>
+      <text x="28" y="124" class="sans" font-size="14.5" fill="#BFC5C3">pipelines alongside cross-platform Python developer CLIs,</text>
+      <text x="28" y="146" class="sans" font-size="14.5" fill="#BFC5C3">distributed search systems, and live Grafana monitoring.</text>
+      <text x="28" y="176" class="mono" font-size="11.5" letter-spacing="1.2" fill="#88908E">KAFKA  ·  SPARK  ·  FLINK  ·  NIFI  ·  GRAFANA</text>
     </g>
 
-    <line x1="116" y1="904" x2="1084" y2="904" stroke="#E2E4E3" stroke-width="0.7" stroke-opacity="0.20"/>
-    <line class="rule-pulse-2" x1="116" y1="904" x2="1084" y2="904" stroke="#E2E4E3" stroke-width="1.1" stroke-opacity="0.55" stroke-dasharray="110 870"/>
+    <line x1="80" y1="1104" x2="1120" y2="1104" stroke="#2B2F34" stroke-width="1"/>
   </g>
 
   <!-- ==================================================================== -->
-  <!-- ZONE III: FEATURED OPEN-SOURCE SYSTEM (y = 976..1380 — Living Flow)  -->
+  <!-- 02 / WHAT I AM CAPABLE OF (y = 1156..1690)                           -->
+  <!-- ==================================================================== -->
+  <g id="zone-capabilities">
+    <text x="80"   y="1162" class="mono" font-size="13" letter-spacing="3" fill="#8E9593">02  /  WHAT I AM CAPABLE OF</text>
+    <text x="1120" y="1162" class="mono" font-size="13" letter-spacing="2.2" fill="#6F7674" text-anchor="end">END-TO-END DELIVERABLES</text>
+    <text x="80"   y="1208" class="roman" font-size="30" letter-spacing="1.2" fill="#F0F2F1">Practical Capabilities Across the Data Lifecycle</text>
+
+    <!-- Capability 1 -->
+    <g transform="translate(80, 1244)">
+      <rect x="0" y="0" width="504" height="118" rx="4" fill="#1B1E21" stroke="#2A2E33" stroke-width="1"/>
+      <rect x="0" y="0" width="3" height="118" rx="1" fill="#5B636B"/>
+      <text x="26" y="36" class="roman" font-size="19" letter-spacing="0.6" fill="#F0F2F1">Automated Ingestion &amp; Data Quality Auditing</text>
+      <text x="26" y="66" class="sans" font-size="14" fill="#BCC2C0">Profile schemas, audit nulls and duplicates, normalize columns,</text>
+      <text x="26" y="88" class="sans" font-size="14" fill="#BCC2C0">and load large datasets in safe chunks from local or remote URLs.</text>
+    </g>
+
+    <!-- Capability 2 -->
+    <g transform="translate(616, 1244)">
+      <rect x="0" y="0" width="504" height="118" rx="4" fill="#1B1E21" stroke="#2A2E33" stroke-width="1"/>
+      <rect x="0" y="0" width="3" height="118" rx="1" fill="#5B636B"/>
+      <text x="26" y="36" class="roman" font-size="19" letter-spacing="0.6" fill="#F0F2F1">Single-Command Containerized Data Stacks</text>
+      <text x="26" y="66" class="sans" font-size="14" fill="#BCC2C0">Package PostgreSQL, pgAdmin, Kafka (KRaft), NiFi, Spark, and</text>
+      <text x="26" y="88" class="sans" font-size="14" fill="#BCC2C0">Grafana into health-checked, reproducible Docker Compose stacks.</text>
+    </g>
+
+    <!-- Capability 3 -->
+    <g transform="translate(80, 1384)">
+      <rect x="0" y="0" width="504" height="118" rx="4" fill="#1B1E21" stroke="#2A2E33" stroke-width="1"/>
+      <rect x="0" y="0" width="3" height="118" rx="1" fill="#5B636B"/>
+      <text x="26" y="36" class="roman" font-size="19" letter-spacing="0.6" fill="#F0F2F1">Cloud Provisioning &amp; Workflow Orchestration</text>
+      <text x="26" y="66" class="sans" font-size="14" fill="#BCC2C0">Provision GCS buckets and BigQuery datasets via Terraform IaC,</text>
+      <text x="26" y="88" class="sans" font-size="14" fill="#BCC2C0">and orchestrate cloud ELT pipelines with Kestra, dlt, and dbt.</text>
+    </g>
+
+    <!-- Capability 4 -->
+    <g transform="translate(616, 1384)">
+      <rect x="0" y="0" width="504" height="118" rx="4" fill="#1B1E21" stroke="#2A2E33" stroke-width="1"/>
+      <rect x="0" y="0" width="3" height="118" rx="1" fill="#5B636B"/>
+      <text x="26" y="36" class="roman" font-size="19" letter-spacing="0.6" fill="#F0F2F1">Dimensional Warehousing &amp; BI Delivery</text>
+      <text x="26" y="66" class="sans" font-size="14" fill="#BCC2C0">Transform raw operational sources into Star Schema warehouses</text>
+      <text x="26" y="88" class="sans" font-size="14" fill="#BCC2C0">(SQL Server &amp; SSIS) feeding forecasting dashboards in Power BI.</text>
+    </g>
+
+    <!-- Capability 5 -->
+    <g transform="translate(80, 1524)">
+      <rect x="0" y="0" width="504" height="118" rx="4" fill="#1B1E21" stroke="#2A2E33" stroke-width="1"/>
+      <rect x="0" y="0" width="3" height="118" rx="1" fill="#5B636B"/>
+      <text x="26" y="36" class="roman" font-size="19" letter-spacing="0.6" fill="#F0F2F1">Real-Time Event &amp; Telemetry Streaming</text>
+      <text x="26" y="66" class="sans" font-size="14" fill="#BCC2C0">Route, process, and score sub-second telemetry and FinTech</text>
+      <text x="26" y="88" class="sans" font-size="14" fill="#BCC2C0">streams through NiFi, Kafka, Spark, and Flink into live sinks.</text>
+    </g>
+
+    <!-- Capability 6 -->
+    <g transform="translate(616, 1524)">
+      <rect x="0" y="0" width="504" height="118" rx="4" fill="#1B1E21" stroke="#2A2E33" stroke-width="1"/>
+      <rect x="0" y="0" width="3" height="118" rx="1" fill="#5B636B"/>
+      <text x="26" y="36" class="roman" font-size="19" letter-spacing="0.6" fill="#F0F2F1">Production Python, CLIs &amp; Algorithms</text>
+      <text x="26" y="66" class="sans" font-size="14" fill="#BCC2C0">Develop cross-platform CLI tools (uv, Click, Rich, SQLAlchemy),</text>
+      <text x="26" y="88" class="sans" font-size="14" fill="#BCC2C0">distributed PySpark IR search engines, and game-playing AI.</text>
+    </g>
+
+    <line x1="80" y1="1690" x2="1120" y2="1690" stroke="#2B2F34" stroke-width="1"/>
+  </g>
+
+  <!-- ==================================================================== -->
+  <!-- 03 / SKILL SETS & TECH STACK (y = 1742..2318)                        -->
+  <!-- ==================================================================== -->
+  <g id="zone-skills">
+    <text x="80"   y="1748" class="mono" font-size="13" letter-spacing="3" fill="#8E9593">03  /  SKILL SETS &amp; STACK</text>
+    <text x="1120" y="1748" class="mono" font-size="13" letter-spacing="2.2" fill="#6F7674" text-anchor="end">TOOLS, LANGUAGES &amp; PLATFORMS</text>
+    <text x="80"   y="1794" class="roman" font-size="30" letter-spacing="1.2" fill="#F0F2F1">Technical Skill Sets</text>
+
+    <!-- Skill Card 1: Languages & Core -->
+    <g transform="translate(80, 1830)">
+      <rect x="0" y="0" width="330" height="208" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="24" y="36" class="roman" font-size="17.5" letter-spacing="1.6" fill="#F0F2F1">LANGUAGES &amp; CORE</text>
+      <line x1="24" y1="52" x2="306" y2="52" stroke="#2F343A" stroke-width="1"/>
+      <g class="mono" font-size="13" fill="#CBD1CF">
+        <text x="24" y="82">Python 3.12+</text>
+        <text x="24" y="110">SQL (Postgres / T-SQL / PL-SQL)</text>
+        <text x="24" y="138">Bash &amp; Shell Scripting</text>
+        <text x="24" y="166">Git &amp; Version Control</text>
+        <text x="24" y="192" fill="#959D9B">Modular &amp; Reproducible Design</text>
+      </g>
+    </g>
+
+    <!-- Skill Card 2: Python Data & CLI -->
+    <g transform="translate(435, 1830)">
+      <rect x="0" y="0" width="330" height="208" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="24" y="36" class="roman" font-size="17.5" letter-spacing="1.6" fill="#F0F2F1">PYTHON DATA &amp; CLI</text>
+      <line x1="24" y1="52" x2="306" y2="52" stroke="#2F343A" stroke-width="1"/>
+      <g class="mono" font-size="13" fill="#CBD1CF">
+        <text x="24" y="82">Pandas  ·  PyArrow</text>
+        <text x="24" y="110">SQLAlchemy  ·  psycopg2</text>
+        <text x="24" y="138">PySpark  ·  TF-IDF VSM</text>
+        <text x="24" y="166">Click  ·  Rich  ·  tqdm</text>
+        <text x="24" y="192" fill="#959D9B">uv  ·  ReportLab</text>
+      </g>
+    </g>
+
+    <!-- Skill Card 3: Databases & Warehouses -->
+    <g transform="translate(790, 1830)">
+      <rect x="0" y="0" width="330" height="208" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="24" y="36" class="roman" font-size="17.5" letter-spacing="1.6" fill="#F0F2F1">DATABASES &amp; DWH</text>
+      <line x1="24" y1="52" x2="306" y2="52" stroke="#2F343A" stroke-width="1"/>
+      <g class="mono" font-size="13" fill="#CBD1CF">
+        <text x="24" y="82">PostgreSQL 17</text>
+        <text x="24" y="110">SQL Server 2022</text>
+        <text x="24" y="138">Google BigQuery</text>
+        <text x="24" y="166">Oracle Database</text>
+        <text x="24" y="192" fill="#959D9B">Star Schema &amp; Lakehouse Sinks</text>
+      </g>
+    </g>
+
+    <!-- Skill Card 4: Streaming & ETL/ELT -->
+    <g transform="translate(80, 2062)">
+      <rect x="0" y="0" width="330" height="208" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="24" y="36" class="roman" font-size="17.5" letter-spacing="1.6" fill="#F0F2F1">STREAMING &amp; ETL</text>
+      <line x1="24" y1="52" x2="306" y2="52" stroke="#2F343A" stroke-width="1"/>
+      <g class="mono" font-size="13" fill="#CBD1CF">
+        <text x="24" y="82">Apache Kafka (KRaft)</text>
+        <text x="24" y="110">Apache Spark  ·  Apache Flink</text>
+        <text x="24" y="138">Apache NiFi  ·  SSIS</text>
+        <text x="24" y="166">dbt  ·  dlt  ·  Kestra</text>
+        <text x="24" y="192" fill="#959D9B">Batch &amp; Real-Time Pipelines</text>
+      </g>
+    </g>
+
+    <!-- Skill Card 5: Cloud, Containers & IaC -->
+    <g transform="translate(435, 2062)">
+      <rect x="0" y="0" width="330" height="208" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="24" y="36" class="roman" font-size="17.5" letter-spacing="1.6" fill="#F0F2F1">CLOUD &amp; INFRA</text>
+      <line x1="24" y1="52" x2="306" y2="52" stroke="#2F343A" stroke-width="1"/>
+      <g class="mono" font-size="13" fill="#CBD1CF">
+        <text x="24" y="82">Docker  ·  Docker Compose</text>
+        <text x="24" y="110">Terraform (IaC)</text>
+        <text x="24" y="138">Google Cloud Platform (GCS)</text>
+        <text x="24" y="166">Linux (Ubuntu)</text>
+        <text x="24" y="192" fill="#959D9B">CI/CD &amp; Environment Automation</text>
+      </g>
+    </g>
+
+    <!-- Skill Card 6: BI, Observability & Quality -->
+    <g transform="translate(790, 2062)">
+      <rect x="0" y="0" width="330" height="208" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="24" y="36" class="roman" font-size="17.5" letter-spacing="1.6" fill="#F0F2F1">BI &amp; OBSERVABILITY</text>
+      <line x1="24" y1="52" x2="306" y2="52" stroke="#2F343A" stroke-width="1"/>
+      <g class="mono" font-size="13" fill="#CBD1CF">
+        <text x="24" y="82">Power BI  ·  Forecasting</text>
+        <text x="24" y="110">Grafana Dashboards</text>
+        <text x="24" y="138">pgAdmin 4</text>
+        <text x="24" y="166">Data Profiling &amp; Auditing</text>
+        <text x="24" y="192" fill="#959D9B">Technical Documentation</text>
+      </g>
+    </g>
+
+    <line x1="80" y1="2318" x2="1120" y2="2318" stroke="#2B2F34" stroke-width="1"/>
+  </g>
+
+  <!-- ==================================================================== -->
+  <!-- 04 / FEATURED OPEN-SOURCE ARCHITECTURE (y = 2370..2718)              -->
   <!-- ==================================================================== -->
   <g id="zone-featured">
-    <text x="116"  y="980" class="mono" font-size="10" letter-spacing="3.6" fill="#E2E4E3" fill-opacity="0.48">02  /  FEATURED OPEN-SOURCE TOOL</text>
-    <text x="1084" y="980" class="mono" font-size="10" letter-spacing="2.4" fill="#E2E4E3" fill-opacity="0.48" text-anchor="end">MARWAN-SHIHA / BASIC-DOCKERIZED-PIPELINE-TOOL</text>
+    <text x="80"   y="2376" class="mono" font-size="13" letter-spacing="3" fill="#8E9593">04  /  FEATURED OPEN-SOURCE TOOL</text>
+    <text x="1120" y="2376" class="mono" font-size="12.5" letter-spacing="1.8" fill="#8E9593" text-anchor="end">MARWAN-SHIHA / BASIC-DOCKERIZED-PIPELINE-TOOL</text>
 
     <a href="https://github.com/marwan-shiha/Basic-Dockerized-Pipeline-Tool" target="_blank">
-      <text x="116" y="1044" class="roman" font-size="30" letter-spacing="4.2" fill="#E2E4E3">BASIC-DOCKERIZED-PIPELINE-TOOL</text>
+      <text x="80" y="2432" class="roman" font-size="32" letter-spacing="2.8" fill="#F2F4F3">BASIC-DOCKERIZED-PIPELINE-TOOL</text>
     </a>
 
-    <text x="118" y="1082" class="mono" font-size="11" letter-spacing="0.6" fill="#E2E4E3" fill-opacity="0.72">Cross-platform CLI that profiles, cleans, and loads CSV or Parquet datasets into an automated Dockerized PostgreSQL stack.</text>
-
-    <!-- ================================================================== -->
-    <!-- LIVING 5-STAGE ANIMATED PIPELINE CONDUIT                           -->
-    <!-- 5 nodes * 164px + 4 conduits * 37px = 820 + 148 = 968px (116..1084)-->
-    <!-- ================================================================== -->
-    <!-- Inter-Stage Conduit Segments ONLY (Never crossing behind text!) -->
-    <g stroke="#E2E4E3" stroke-width="0.75" stroke-opacity="0.24">
-      <line x1="280" y1="1186" x2="317" y2="1186"/>
-      <line x1="481" y1="1186" x2="518" y2="1186"/>
-      <line x1="682" y1="1186" x2="719" y2="1186"/>
-      <line x1="883" y1="1186" x2="920" y2="1186"/>
-    </g>
-    <g class="pipe-dash" stroke="#E2E4E3" stroke-width="1.35" stroke-opacity="0.68" stroke-dasharray="5 9">
-      <line x1="280" y1="1186" x2="317" y2="1186"/>
-      <line x1="481" y1="1186" x2="518" y2="1186"/>
-      <line x1="682" y1="1186" x2="719" y2="1186"/>
-      <line x1="883" y1="1186" x2="920" y2="1186"/>
+    <!-- Completed Status Badge -->
+    <g transform="translate(996, 2406)">
+      <rect x="0" y="0" width="124" height="28" rx="14" fill="#1D2320" stroke="#365947" stroke-width="1"/>
+      <circle cx="16" cy="14" r="3" fill="#7BBF99"/>
+      <text x="28" y="18" class="mono" font-size="11" letter-spacing="1.4" fill="#B9DAC7">COMPLETED</text>
     </g>
 
-    <!-- Traveling Silver Data Packet (Passes cleanly behind opaque stage plates!) -->
-    <circle r="3.2" fill="#E2E4E3">
-      <animate attributeName="cx" values="198;1002" dur="10s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="1186;1186" dur="10s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.08;0.92;1" dur="10s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="7.5" fill="#E2E4E3" fill-opacity="0.20">
-      <animate attributeName="cx" values="198;1002" dur="10s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="1186;1186" dur="10s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.45;0.45;0" keyTimes="0;0.08;0.92;1" dur="10s" repeatCount="indefinite"/>
+    <text x="80" y="2468" class="sans" font-size="15.5" fill="#C4CAC8">Cross-platform Python CLI that profiles, cleans, and loads CSV or Parquet datasets into an automated Dockerized PostgreSQL 17 stack.</text>
+
+    <!-- 5-Stage Pipeline Conduits (5 * 180px + 4 * 35px = 1040px) -->
+    <g stroke="#343940" stroke-width="1.5">
+      <line x1="260" y1="2564" x2="295" y2="2564"/>
+      <line x1="475" y1="2564" x2="510" y2="2564"/>
+      <line x1="690" y1="2564" x2="725" y2="2564"/>
+      <line x1="905" y1="2564" x2="940" y2="2564"/>
+    </g>
+    <g class="pipe-dash" stroke="#A6B0AC" stroke-width="1.5" stroke-dasharray="5 9">
+      <line x1="260" y1="2564" x2="295" y2="2564"/>
+      <line x1="475" y1="2564" x2="510" y2="2564"/>
+      <line x1="690" y1="2564" x2="725" y2="2564"/>
+      <line x1="905" y1="2564" x2="940" y2="2564"/>
+    </g>
+
+    <!-- Subtle Traveling Data Dot -->
+    <circle r="3.2" fill="#D5DDDD">
+      <animate attributeName="cx" values="170;1030" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="2564;2564" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.08;0.92;1" dur="10s" repeatCount="indefinite"/>
     </circle>
 
     <!-- Stage 1 -->
-    <g transform="translate(116, 1140)">
-      <rect x="0" y="0" width="164" height="92" fill="#353739"/>
-      <rect class="p-node-1" x="0" y="0" width="164" height="92" fill="#E2E4E3" fill-opacity="0.025" stroke="#E2E4E3" stroke-width="1" stroke-opacity="0.26"/>
-      <text x="82" y="28" class="mono" font-size="9" letter-spacing="2.2" fill="#E2E4E3" fill-opacity="0.48" text-anchor="middle">01</text>
-      <text x="82" y="53" class="roman" font-size="13.5" letter-spacing="2.2" fill="#E2E4E3" text-anchor="middle">INTAKE</text>
-      <text x="82" y="74" class="mono" font-size="8.8" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.62" text-anchor="middle">CSV · PARQUET</text>
+    <g transform="translate(80, 2506)">
+      <rect x="0" y="0" width="180" height="116" rx="4" fill="#1D2023" stroke="#343940" stroke-width="1"/>
+      <text x="90" y="32" class="mono" font-size="12" letter-spacing="2" fill="#8E9593" text-anchor="middle">01</text>
+      <text x="90" y="64" class="roman" font-size="17" letter-spacing="1.8" fill="#F0F2F1" text-anchor="middle">INTAKE</text>
+      <text x="90" y="92" class="mono" font-size="11" letter-spacing="1" fill="#A5ADA9" text-anchor="middle">CSV · PARQUET</text>
     </g>
 
     <!-- Stage 2 -->
-    <g transform="translate(317, 1140)">
-      <rect x="0" y="0" width="164" height="92" fill="#353739"/>
-      <rect class="p-node-2" x="0" y="0" width="164" height="92" fill="#E2E4E3" fill-opacity="0.025" stroke="#E2E4E3" stroke-width="1" stroke-opacity="0.26"/>
-      <text x="82" y="28" class="mono" font-size="9" letter-spacing="2.2" fill="#E2E4E3" fill-opacity="0.48" text-anchor="middle">02</text>
-      <text x="82" y="53" class="roman" font-size="13.5" letter-spacing="2.2" fill="#E2E4E3" text-anchor="middle">PROFILER</text>
-      <text x="82" y="74" class="mono" font-size="8.8" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.62" text-anchor="middle">NULL &amp; DUP AUDIT</text>
+    <g transform="translate(295, 2506)">
+      <rect x="0" y="0" width="180" height="116" rx="4" fill="#1D2023" stroke="#343940" stroke-width="1"/>
+      <text x="90" y="32" class="mono" font-size="12" letter-spacing="2" fill="#8E9593" text-anchor="middle">02</text>
+      <text x="90" y="64" class="roman" font-size="17" letter-spacing="1.8" fill="#F0F2F1" text-anchor="middle">PROFILER</text>
+      <text x="90" y="92" class="mono" font-size="11" letter-spacing="1" fill="#A5ADA9" text-anchor="middle">NULL &amp; DUP AUDIT</text>
     </g>
 
     <!-- Stage 3 -->
-    <g transform="translate(518, 1140)">
-      <rect x="0" y="0" width="164" height="92" fill="#353739"/>
-      <rect class="p-node-3" x="0" y="0" width="164" height="92" fill="#E2E4E3" fill-opacity="0.025" stroke="#E2E4E3" stroke-width="1" stroke-opacity="0.26"/>
-      <text x="82" y="28" class="mono" font-size="9" letter-spacing="2.2" fill="#E2E4E3" fill-opacity="0.48" text-anchor="middle">03</text>
-      <text x="82" y="53" class="roman" font-size="13.5" letter-spacing="2.2" fill="#E2E4E3" text-anchor="middle">CLEANING</text>
-      <text x="82" y="74" class="mono" font-size="8.8" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.62" text-anchor="middle">CLI TRANSFORMS</text>
+    <g transform="translate(510, 2506)">
+      <rect x="0" y="0" width="180" height="116" rx="4" fill="#1D2023" stroke="#343940" stroke-width="1"/>
+      <text x="90" y="32" class="mono" font-size="12" letter-spacing="2" fill="#8E9593" text-anchor="middle">03</text>
+      <text x="90" y="64" class="roman" font-size="17" letter-spacing="1.8" fill="#F0F2F1" text-anchor="middle">CLEANING</text>
+      <text x="90" y="92" class="mono" font-size="11" letter-spacing="1" fill="#A5ADA9" text-anchor="middle">CLI TRANSFORMS</text>
     </g>
 
     <!-- Stage 4 -->
-    <g transform="translate(719, 1140)">
-      <rect x="0" y="0" width="164" height="92" fill="#353739"/>
-      <rect class="p-node-4" x="0" y="0" width="164" height="92" fill="#E2E4E3" fill-opacity="0.025" stroke="#E2E4E3" stroke-width="1" stroke-opacity="0.26"/>
-      <text x="82" y="28" class="mono" font-size="9" letter-spacing="2.2" fill="#E2E4E3" fill-opacity="0.48" text-anchor="middle">04</text>
-      <text x="82" y="53" class="roman" font-size="13.5" letter-spacing="2.2" fill="#E2E4E3" text-anchor="middle">COMPOSE</text>
-      <text x="82" y="74" class="mono" font-size="8.8" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.62" text-anchor="middle">AUTO DOCKER</text>
+    <g transform="translate(725, 2506)">
+      <rect x="0" y="0" width="180" height="116" rx="4" fill="#1D2023" stroke="#343940" stroke-width="1"/>
+      <text x="90" y="32" class="mono" font-size="12" letter-spacing="2" fill="#8E9593" text-anchor="middle">04</text>
+      <text x="90" y="64" class="roman" font-size="17" letter-spacing="1.8" fill="#F0F2F1" text-anchor="middle">COMPOSE</text>
+      <text x="90" y="92" class="mono" font-size="11" letter-spacing="1" fill="#A5ADA9" text-anchor="middle">AUTO DOCKER</text>
     </g>
 
     <!-- Stage 5 -->
-    <g transform="translate(920, 1140)">
-      <rect x="0" y="0" width="164" height="92" fill="#353739"/>
-      <rect class="p-node-5" x="0" y="0" width="164" height="92" fill="#E2E4E3" fill-opacity="0.025" stroke="#E2E4E3" stroke-width="1" stroke-opacity="0.26"/>
-      <text x="82" y="28" class="mono" font-size="9" letter-spacing="2.2" fill="#E2E4E3" fill-opacity="0.48" text-anchor="middle">05</text>
-      <text x="82" y="53" class="roman" font-size="13.5" letter-spacing="2.2" fill="#E2E4E3" text-anchor="middle">POSTGRES</text>
-      <text x="82" y="74" class="mono" font-size="8.8" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.62" text-anchor="middle">CHUNKED + PGADMIN</text>
+    <g transform="translate(940, 2506)">
+      <rect x="0" y="0" width="180" height="116" rx="4" fill="#1D2023" stroke="#343940" stroke-width="1"/>
+      <text x="90" y="32" class="mono" font-size="12" letter-spacing="2" fill="#8E9593" text-anchor="middle">05</text>
+      <text x="90" y="64" class="roman" font-size="17" letter-spacing="1.8" fill="#F0F2F1" text-anchor="middle">POSTGRES</text>
+      <text x="90" y="92" class="mono" font-size="11" letter-spacing="1" fill="#A5ADA9" text-anchor="middle">CHUNKED + PGADMIN</text>
     </g>
 
-    <text x="116" y="1274" class="mono" font-size="9.6" letter-spacing="2.0" fill="#E2E4E3" fill-opacity="0.48">PYTHON   ·   UV   ·   CLICK   ·   RICH   ·   PANDAS   ·   PYARROW   ·   SQLALCHEMY   ·   DOCKER</text>
+    <text x="80" y="2668" class="mono" font-size="12" letter-spacing="1.5" fill="#8E9593">PYTHON 3.12  ·  UV  ·  CLICK  ·  RICH  ·  PANDAS  ·  PYARROW  ·  SQLALCHEMY  ·  DOCKER  ·  POSTGRESQL 17</text>
 
-    <line x1="116" y1="1338" x2="1084" y2="1338" stroke="#E2E4E3" stroke-width="0.7" stroke-opacity="0.20"/>
-    <line class="rule-pulse-3" x1="116" y1="1338" x2="1084" y2="1338" stroke="#E2E4E3" stroke-width="1.1" stroke-opacity="0.55" stroke-dasharray="110 870"/>
+    <line x1="80" y1="2718" x2="1120" y2="2718" stroke="#2B2F34" stroke-width="1"/>
   </g>
 
   <!-- ==================================================================== -->
-  <!-- ZONE IV: SELECTED WORKS (y = 1410..2010 — Spacious 2x3 Gallery Grid) -->
+  <!-- 05 / COMPLETED PROJECTS (ALL 8 PROJECTS MARKED COMPLETED)            -->
   <!-- ==================================================================== -->
-  <g id="zone-works">
-    <text x="116"  y="1414" class="mono" font-size="10" letter-spacing="3.6" fill="#E2E4E3" fill-opacity="0.48">03  /  SELECTED WORKS</text>
-    <text x="1084" y="1414" class="mono" font-size="10" letter-spacing="2.6" fill="#E2E4E3" fill-opacity="0.38" text-anchor="end">COMPLETED &amp; ACTIVE</text>    <g class="work-card" transform="translate(116, 1462)">
-      <rect class="card-frame" x="0" y="0" width="464" height="156" fill="#E2E4E3" fill-opacity="0.02" stroke="#E2E4E3" stroke-width="0.75"/>
-      <text x="26" y="30" class="roman" font-size="12" letter-spacing="2.4" fill="#E2E4E3" fill-opacity="0.52">I</text>
-      
-      <text x="438" y="30" class="mono" font-size="9" letter-spacing="2.2" fill="#E2E4E3" fill-opacity="0.52" text-anchor="end">COMPLETED</text>
+  <g id="zone-projects">
+    <text x="80"   y="2776" class="mono" font-size="13" letter-spacing="3" fill="#8E9593">05  /  SELECTED PROJECTS</text>
+    <text x="1120" y="2776" class="mono" font-size="13" letter-spacing="2.2" fill="#9BC9AD" text-anchor="end">08 / 08 COMPLETED</text>
+    <text x="80"   y="2822" class="roman" font-size="30" letter-spacing="1.2" fill="#F0F2F1">Completed Engineering Works</text>
 
-      <text x="26" y="64" class="roman" font-size="18.5" letter-spacing="2.2" fill="#E2E4E3">NYC TAXI PIPELINE &amp; IaC</text>
+    <!-- Project I -->
+    <g class="card-hover" transform="translate(80, 2858)">
+      <rect class="card-box" x="0" y="0" width="504" height="208" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="28" y="34" class="roman" font-size="14" letter-spacing="2.4" fill="#8E9593">I</text>
+      <g transform="translate(362, 15)">
+        <rect x="0" y="0" width="114" height="26" rx="13" fill="#1D2320" stroke="#365947" stroke-width="1"/>
+        <circle cx="16" cy="13" r="2.8" fill="#7BBF99"/>
+        <text x="27" y="17" class="mono" font-size="10.5" letter-spacing="1.2" fill="#B9DAC7">COMPLETED</text>
+      </g>
+      <text x="28" y="74" class="roman" font-size="21.5" letter-spacing="1.4" fill="#F0F2F1">NYC TAXI PIPELINE &amp; IaC</text>
+      <text x="28" y="106" class="sans" font-size="14" fill="#BFC5C3">Chunked Parquet &amp; CSV ingestion pipeline into Dockerized</text>
+      <text x="28" y="128" class="sans" font-size="14" fill="#BFC5C3">PostgreSQL 17, paired with modular Terraform provisioning</text>
+      <text x="28" y="150" class="sans" font-size="14" fill="#BFC5C3">of Google Cloud Storage (GCS) buckets and BigQuery.</text>
+      <text x="28" y="184" class="mono" font-size="11.5" letter-spacing="1.2" fill="#88908E">PYTHON  ·  POSTGRES 17  ·  DOCKER  ·  TERRAFORM  ·  GCP</text>
+    </g>
 
-      <text x="26" y="92"  class="mono" font-size="10" letter-spacing="0.2" fill="#E2E4E3" fill-opacity="0.72">Chunked Parquet &amp; CSV ingestion into Dockerized PostgreSQL 17,</text>
-      <text x="26" y="110" class="mono" font-size="10" letter-spacing="0.2" fill="#E2E4E3" fill-opacity="0.72">paired with Terraform provisioning of GCP GCS &amp; BigQuery.</text>
-
-      <text x="26" y="138" class="mono" font-size="8.8" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.46">PYTHON  ·  POSTGRES 17  ·  DOCKER  ·  TERRAFORM  ·  GCP</text>
-    </g>    <g class="work-card" transform="translate(620, 1462)">
+    <!-- Project II -->
+    <g class="card-hover" transform="translate(616, 2858)">
       <a href="https://github.com/marwan-shiha/Basic-Dockerized-Pipeline-Tool" target="_blank">
-      <rect class="card-frame" x="0" y="0" width="464" height="156" fill="#E2E4E3" fill-opacity="0.02" stroke="#E2E4E3" stroke-width="0.75"/>
-      <text x="26" y="30" class="roman" font-size="12" letter-spacing="2.4" fill="#E2E4E3" fill-opacity="0.52">II</text>
-      
-      <text x="438" y="30" class="mono" font-size="9" letter-spacing="2.2" fill="#E2E4E3" fill-opacity="0.52" text-anchor="end">COMPLETED</text>
-
-      <text x="26" y="64" class="roman" font-size="18.5" letter-spacing="2.2" fill="#E2E4E3">DOCKERIZED PIPELINE CLI  ↗</text>
-
-      <text x="26" y="92"  class="mono" font-size="10" letter-spacing="0.2" fill="#E2E4E3" fill-opacity="0.72">Standalone CLI profiling nulls/duplicates, cleaning schemas,</text>
-      <text x="26" y="110" class="mono" font-size="10" letter-spacing="0.2" fill="#E2E4E3" fill-opacity="0.72">and orchestrating PostgreSQL + pgAdmin via Docker Compose.</text>
-
-      <text x="26" y="138" class="mono" font-size="8.8" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.46">PYTHON  ·  CLICK  ·  RICH  ·  PANDAS  ·  DOCKER</text>
+        <rect class="card-box" x="0" y="0" width="504" height="208" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+        <text x="28" y="34" class="roman" font-size="14" letter-spacing="2.4" fill="#8E9593">II</text>
+        <g transform="translate(362, 15)">
+          <rect x="0" y="0" width="114" height="26" rx="13" fill="#1D2320" stroke="#365947" stroke-width="1"/>
+          <circle cx="16" cy="13" r="2.8" fill="#7BBF99"/>
+          <text x="27" y="17" class="mono" font-size="10.5" letter-spacing="1.2" fill="#B9DAC7">COMPLETED</text>
+        </g>
+        <text x="28" y="74" class="roman" font-size="21.5" letter-spacing="1.4" fill="#F0F2F1">DOCKERIZED PIPELINE CLI  ↗</text>
+        <text x="28" y="106" class="sans" font-size="14" fill="#BFC5C3">Standalone cross-platform CLI profiling nulls &amp; duplicates,</text>
+        <text x="28" y="128" class="sans" font-size="14" fill="#BFC5C3">cleaning schemas interactively, and orchestrating PostgreSQL</text>
+        <text x="28" y="150" class="sans" font-size="14" fill="#BFC5C3">+ pgAdmin 4 automatically via Docker Compose.</text>
+        <text x="28" y="184" class="mono" font-size="11.5" letter-spacing="1.2" fill="#88908E">PYTHON  ·  UV  ·  CLICK  ·  RICH  ·  PANDAS  ·  DOCKER</text>
       </a>
-    </g>    <g class="work-card" transform="translate(116, 1646)">
-      <rect class="card-frame" x="0" y="0" width="464" height="156" fill="#E2E4E3" fill-opacity="0.02" stroke="#E2E4E3" stroke-width="0.75"/>
-      <text x="26" y="30" class="roman" font-size="12" letter-spacing="2.4" fill="#E2E4E3" fill-opacity="0.52">III</text>
-      
-      <text x="438" y="30" class="mono" font-size="9" letter-spacing="2.2" fill="#E2E4E3" fill-opacity="0.52" text-anchor="end">COMPLETED</text>
+    </g>
 
-      <text x="26" y="64" class="roman" font-size="18.5" letter-spacing="2.2" fill="#E2E4E3">IS 313 IR SEARCH ENGINE</text>
+    <!-- Project III -->
+    <g class="card-hover" transform="translate(80, 3090)">
+      <rect class="card-box" x="0" y="0" width="504" height="208" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="28" y="34" class="roman" font-size="14" letter-spacing="2.4" fill="#8E9593">III</text>
+      <g transform="translate(362, 15)">
+        <rect x="0" y="0" width="114" height="26" rx="13" fill="#1D2320" stroke="#365947" stroke-width="1"/>
+        <circle cx="16" cy="13" r="2.8" fill="#7BBF99"/>
+        <text x="27" y="17" class="mono" font-size="10.5" letter-spacing="1.2" fill="#B9DAC7">COMPLETED</text>
+      </g>
+      <text x="28" y="74" class="roman" font-size="21.5" letter-spacing="1.4" fill="#F0F2F1">IS 313 IR SEARCH ENGINE</text>
+      <text x="28" y="106" class="sans" font-size="14" fill="#BFC5C3">Distributed PySpark positional index supporting Boolean and</text>
+      <text x="28" y="128" class="sans" font-size="14" fill="#BFC5C3">phrase queries, TF-IDF L2 cosine similarity ranking, and</text>
+      <text x="28" y="150" class="sans" font-size="14" fill="#BFC5C3">programmatic PDF report generation via ReportLab.</text>
+      <text x="28" y="184" class="mono" font-size="11.5" letter-spacing="1.2" fill="#88908E">PYTHON  ·  PYSPARK  ·  TF-IDF VSM  ·  REPORTLAB</text>
+    </g>
 
-      <text x="26" y="92"  class="mono" font-size="10" letter-spacing="0.2" fill="#E2E4E3" fill-opacity="0.72">Distributed PySpark positional index with Boolean/phrase queries,</text>
-      <text x="26" y="110" class="mono" font-size="10" letter-spacing="0.2" fill="#E2E4E3" fill-opacity="0.72">TF-IDF L2 cosine ranking, and programmatic ReportLab PDFs.</text>
+    <!-- Project IV -->
+    <g class="card-hover" transform="translate(616, 3090)">
+      <rect class="card-box" x="0" y="0" width="504" height="208" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="28" y="34" class="roman" font-size="14" letter-spacing="2.4" fill="#8E9593">IV</text>
+      <g transform="translate(362, 15)">
+        <rect x="0" y="0" width="114" height="26" rx="13" fill="#1D2320" stroke="#365947" stroke-width="1"/>
+        <circle cx="16" cy="13" r="2.8" fill="#7BBF99"/>
+        <text x="27" y="17" class="mono" font-size="10.5" letter-spacing="1.2" fill="#B9DAC7">COMPLETED</text>
+      </g>
+      <text x="28" y="74" class="roman" font-size="21.5" letter-spacing="1.4" fill="#F0F2F1">GAME OF AMAZONS AI</text>
+      <text x="28" y="106" class="sans" font-size="14" fill="#BFC5C3">Adversarial strategy game agent combining Alpha-Beta pruned</text>
+      <text x="28" y="128" class="sans" font-size="14" fill="#BFC5C3">Minimax search with legal queen mobility heuristics and</text>
+      <text x="28" y="150" class="sans" font-size="14" fill="#BFC5C3">breadth-first search (BFS) territory control evaluation.</text>
+      <text x="28" y="184" class="mono" font-size="11.5" letter-spacing="1.2" fill="#88908E">PYTHON  ·  MINIMAX  ·  ALPHA-BETA  ·  BFS</text>
+    </g>
 
-      <text x="26" y="138" class="mono" font-size="8.8" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.46">PYTHON  ·  PYSPARK  ·  TF-IDF VSM  ·  REPORTLAB</text>
-    </g>    <g class="work-card" transform="translate(620, 1646)">
-      <rect class="card-frame" x="0" y="0" width="464" height="156" fill="#E2E4E3" fill-opacity="0.02" stroke="#E2E4E3" stroke-width="0.75"/>
-      <text x="26" y="30" class="roman" font-size="12" letter-spacing="2.4" fill="#E2E4E3" fill-opacity="0.52">IV</text>
-      
-      <text x="438" y="30" class="mono" font-size="9" letter-spacing="2.2" fill="#E2E4E3" fill-opacity="0.52" text-anchor="end">COMPLETED</text>
-
-      <text x="26" y="64" class="roman" font-size="18.5" letter-spacing="2.2" fill="#E2E4E3">GAME OF AMAZONS AI</text>
-
-      <text x="26" y="92"  class="mono" font-size="10" letter-spacing="0.2" fill="#E2E4E3" fill-opacity="0.72">Adversarial game agent combining Alpha-Beta pruned Minimax</text>
-      <text x="26" y="110" class="mono" font-size="10" letter-spacing="0.2" fill="#E2E4E3" fill-opacity="0.72">with legal queen mobility and BFS territory evaluation.</text>
-
-      <text x="26" y="138" class="mono" font-size="8.8" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.46">PYTHON  ·  MINIMAX  ·  ALPHA-BETA  ·  BFS</text>
-    </g>    <g class="work-card" transform="translate(116, 1830)">
+    <!-- Project V -->
+    <g class="card-hover" transform="translate(80, 3322)">
       <a href="https://github.com/MoaazHF/bi-project" target="_blank">
-      <rect class="card-frame" x="0" y="0" width="464" height="156" fill="#E2E4E3" fill-opacity="0.02" stroke="#E2E4E3" stroke-width="0.75"/>
-      <text x="26" y="30" class="roman" font-size="12" letter-spacing="2.4" fill="#E2E4E3" fill-opacity="0.52">V</text>
-            <circle cx="382" cy="26" r="2.4" fill="#E2E4E3" class="beacon-dot"/>
-      <text x="438" y="30" class="mono" font-size="9" letter-spacing="2.2" fill="#E2E4E3" fill-opacity="0.52" text-anchor="end">ACTIVE</text>
-
-      <text x="26" y="64" class="roman" font-size="18.5" letter-spacing="2.2" fill="#E2E4E3">DEPOSITDW WAREHOUSE  ↗</text>
-
-      <text x="26" y="92"  class="mono" font-size="10" letter-spacing="0.2" fill="#E2E4E3" fill-opacity="0.72">SQL Server 2022 Star Schema &amp; SSIS ETL across 3,227 counties,</text>
-      <text x="26" y="110" class="mono" font-size="10" letter-spacing="0.2" fill="#E2E4E3" fill-opacity="0.72">powering lagged economic &amp; deposit forecasts in Power BI.</text>
-
-      <text x="26" y="138" class="mono" font-size="8.8" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.46">SQL SERVER 2022  ·  SSIS  ·  STAR SCHEMA  ·  POWER BI</text>
+        <rect class="card-box" x="0" y="0" width="504" height="208" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+        <text x="28" y="34" class="roman" font-size="14" letter-spacing="2.4" fill="#8E9593">V</text>
+        <g transform="translate(362, 15)">
+          <rect x="0" y="0" width="114" height="26" rx="13" fill="#1D2320" stroke="#365947" stroke-width="1"/>
+          <circle cx="16" cy="13" r="2.8" fill="#7BBF99"/>
+          <text x="27" y="17" class="mono" font-size="10.5" letter-spacing="1.2" fill="#B9DAC7">COMPLETED</text>
+        </g>
+        <text x="28" y="74" class="roman" font-size="21.5" letter-spacing="1.4" fill="#F0F2F1">DEPOSITDW WAREHOUSE  ↗</text>
+        <text x="28" y="106" class="sans" font-size="14" fill="#BFC5C3">SQL Server 2022 Star Schema warehouse &amp; SSIS ETL pipeline</text>
+        <text x="28" y="128" class="sans" font-size="14" fill="#BFC5C3">integrating economic records across 3,227 counties to power</text>
+        <text x="28" y="150" class="sans" font-size="14" fill="#BFC5C3">lagged deposit and regional forecasting in Power BI.</text>
+        <text x="28" y="184" class="mono" font-size="11.5" letter-spacing="1.2" fill="#88908E">SQL SERVER 2022  ·  SSIS  ·  STAR SCHEMA  ·  POWER BI</text>
       </a>
-    </g>    <g class="work-card" transform="translate(620, 1830)">
-      <rect class="card-frame" x="0" y="0" width="464" height="156" fill="#E2E4E3" fill-opacity="0.02" stroke="#E2E4E3" stroke-width="0.75"/>
-      <text x="26" y="30" class="roman" font-size="12" letter-spacing="2.4" fill="#E2E4E3" fill-opacity="0.52">VI</text>
-            <circle cx="382" cy="26" r="2.4" fill="#E2E4E3" class="beacon-dot"/>
-      <text x="438" y="30" class="mono" font-size="9" letter-spacing="2.2" fill="#E2E4E3" fill-opacity="0.52" text-anchor="end">ACTIVE</text>
+    </g>
 
-      <text x="26" y="64" class="roman" font-size="18.5" letter-spacing="2.2" fill="#E2E4E3">FLEET TELEMETRY STREAM</text>
+    <!-- Project VI -->
+    <g class="card-hover" transform="translate(616, 3322)">
+      <rect class="card-box" x="0" y="0" width="504" height="208" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="28" y="34" class="roman" font-size="14" letter-spacing="2.4" fill="#8E9593">VI</text>
+      <g transform="translate(362, 15)">
+        <rect x="0" y="0" width="114" height="26" rx="13" fill="#1D2320" stroke="#365947" stroke-width="1"/>
+        <circle cx="16" cy="13" r="2.8" fill="#7BBF99"/>
+        <text x="27" y="17" class="mono" font-size="10.5" letter-spacing="1.2" fill="#B9DAC7">COMPLETED</text>
+      </g>
+      <text x="28" y="74" class="roman" font-size="21.5" letter-spacing="1.4" fill="#F0F2F1">FLEET TELEMETRY STREAM</text>
+      <text x="28" y="106" class="sans" font-size="14" fill="#BFC5C3">Real-time containerized Ubuntu data stack routing live fleet</text>
+      <text x="28" y="128" class="sans" font-size="14" fill="#BFC5C3">telemetry from Apache NiFi into Kafka (KRaft), Spark</text>
+      <text x="28" y="150" class="sans" font-size="14" fill="#BFC5C3">stream processing, PostgreSQL storage, and Grafana.</text>
+      <text x="28" y="184" class="mono" font-size="11.5" letter-spacing="1.2" fill="#88908E">KAFKA (KRAFT)  ·  NIFI  ·  SPARK  ·  POSTGRES  ·  GRAFANA</text>
+    </g>
 
-      <text x="26" y="92"  class="mono" font-size="10" letter-spacing="0.2" fill="#E2E4E3" fill-opacity="0.72">Real-time containerized Ubuntu stack routing live telemetry</text>
-      <text x="26" y="110" class="mono" font-size="10" letter-spacing="0.2" fill="#E2E4E3" fill-opacity="0.72">from Apache NiFi into Kafka (KRaft), Spark, Postgres &amp; Grafana.</text>
+    <!-- Project VII -->
+    <g class="card-hover" transform="translate(80, 3554)">
+      <rect class="card-box" x="0" y="0" width="504" height="208" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="28" y="34" class="roman" font-size="14" letter-spacing="2.4" fill="#8E9593">VII</text>
+      <g transform="translate(362, 15)">
+        <rect x="0" y="0" width="114" height="26" rx="13" fill="#1D2320" stroke="#365947" stroke-width="1"/>
+        <circle cx="16" cy="13" r="2.8" fill="#7BBF99"/>
+        <text x="27" y="17" class="mono" font-size="10.5" letter-spacing="1.2" fill="#B9DAC7">COMPLETED</text>
+      </g>
+      <text x="28" y="74" class="roman" font-size="21.5" letter-spacing="1.4" fill="#F0F2F1">DE ZOOMCAMP CLOUD &amp; STREAM</text>
+      <text x="28" y="106" class="sans" font-size="14" fill="#BFC5C3">End-to-end cloud ELT and stream-processing capstone built</text>
+      <text x="28" y="128" class="sans" font-size="14" fill="#BFC5C3">with Kestra orchestration, dlt ingestion, BigQuery analytics,</text>
+      <text x="28" y="150" class="sans" font-size="14" fill="#BFC5C3">dbt dimensional transformations, and Apache Flink.</text>
+      <text x="28" y="184" class="mono" font-size="11.5" letter-spacing="1.2" fill="#88908E">KESTRA  ·  DLT  ·  BIGQUERY  ·  DBT  ·  FLINK</text>
+    </g>
 
-      <text x="26" y="138" class="mono" font-size="8.8" letter-spacing="1.2" fill="#E2E4E3" fill-opacity="0.46">KAFKA (KRAFT)  ·  NIFI  ·  SPARK  ·  POSTGRES  ·  GRAFANA</text>
-    </g>    <line x1="116" y1="2056" x2="1084" y2="2056" stroke="#E2E4E3" stroke-width="0.7" stroke-opacity="0.20"/>
-    <line class="rule-pulse-4" x1="116" y1="2056" x2="1084" y2="2056" stroke="#E2E4E3" stroke-width="1.1" stroke-opacity="0.55" stroke-dasharray="110 870"/>
+    <!-- Project VIII -->
+    <g class="card-hover" transform="translate(616, 3554)">
+      <rect class="card-box" x="0" y="0" width="504" height="208" rx="4" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+      <text x="28" y="34" class="roman" font-size="14" letter-spacing="2.4" fill="#8E9593">VIII</text>
+      <g transform="translate(362, 15)">
+        <rect x="0" y="0" width="114" height="26" rx="13" fill="#1D2320" stroke="#365947" stroke-width="1"/>
+        <circle cx="16" cy="13" r="2.8" fill="#7BBF99"/>
+        <text x="27" y="17" class="mono" font-size="10.5" letter-spacing="1.2" fill="#B9DAC7">COMPLETED</text>
+      </g>
+      <text x="28" y="74" class="roman" font-size="21.5" letter-spacing="1.4" fill="#F0F2F1">FINTECH FRAUD DATAOPS</text>
+      <text x="28" y="106" class="sans" font-size="14" fill="#BFC5C3">Sub-second Kafka and Flink streaming fraud-scoring platform</text>
+      <text x="28" y="128" class="sans" font-size="14" fill="#BFC5C3">writing to dual analytical lakehouse sinks with automated</text>
+      <text x="28" y="150" class="sans" font-size="14" fill="#BFC5C3">Terraform cloud provisioning and reproducible CI/CD.</text>
+      <text x="28" y="184" class="mono" font-size="11.5" letter-spacing="1.2" fill="#88908E">KAFKA  ·  FLINK  ·  TERRAFORM  ·  LAKEHOUSE  ·  CI/CD</text>
+    </g>
+
+    <line x1="80" y1="3812" x2="1120" y2="3812" stroke="#2B2F34" stroke-width="1"/>
   </g>
 
   <!-- ==================================================================== -->
-  <!-- ZONE V: MMXXVII HORIZON (y = 2120..2285 — Quiet Blueprint Roadmap)   -->
+  <!-- 06 / ENGINEERING PRINCIPLES & COLOPHON (y = 3856..4040)              -->
   <!-- ==================================================================== -->
-  <g id="zone-horizon">
-    <text x="116"  y="2124" class="mono" font-size="10" letter-spacing="3.6" fill="#E2E4E3" fill-opacity="0.48">04  /  HORIZON  ·  MMXXVII</text>
-    <text x="1084" y="2124" class="mono" font-size="10" letter-spacing="2.6" fill="#E2E4E3" fill-opacity="0.38" text-anchor="end">UPCOMING ARCHITECTURE</text>
-
-    <!-- Horizon VII -->
-    <g transform="translate(116, 2168)">
-      <line class="slow-dash" x1="0" y1="0" x2="464" y2="0" stroke="#E2E4E3" stroke-width="0.8" stroke-opacity="0.38" stroke-dasharray="5 9"/>
-      <text x="0" y="34" class="roman" font-size="17" letter-spacing="2.2" fill="#E2E4E3" fill-opacity="0.90">VII  ·  DE ZOOMCAMP CLOUD &amp; STREAMING</text>
-      <text x="0" y="60" class="mono" font-size="10" letter-spacing="0.3" fill="#E2E4E3" fill-opacity="0.66">Cloud ELT &amp; streaming capstone with Kestra, dlt, BigQuery, dbt &amp; Flink.</text>
+  <g id="zone-principles">
+    <g transform="translate(80, 3862)">
+      <text x="0" y="0" class="mono" font-size="12" letter-spacing="2" fill="#D5DDDD">REPRODUCIBLE BY DEFAULT</text>
+      <text x="0" y="26" class="sans" font-size="13.5" fill="#98A09E">Every stack runs cleanly via Docker &amp; IaC.</text>
     </g>
 
-    <!-- Horizon VIII -->
-    <g transform="translate(620, 2168)">
-      <line class="slow-dash" x1="0" y1="0" x2="464" y2="0" stroke="#E2E4E3" stroke-width="0.8" stroke-opacity="0.38" stroke-dasharray="5 9"/>
-      <text x="0" y="34" class="roman" font-size="17" letter-spacing="2.2" fill="#E2E4E3" fill-opacity="0.90">VIII  ·  FINTECH FRAUD DATAOPS PLATFORM</text>
-      <text x="0" y="60" class="mono" font-size="10" letter-spacing="0.3" fill="#E2E4E3" fill-opacity="0.66">Sub-second Kafka/Flink fraud scoring, dual lakehouse sinks &amp; Terraform CI/CD.</text>
+    <g transform="translate(435, 3862)">
+      <text x="0" y="0" class="mono" font-size="12" letter-spacing="2" fill="#D5DDDD">DATA QUALITY FIRST</text>
+      <text x="0" y="26" class="sans" font-size="13.5" fill="#98A09E">Automated profiling, audits &amp; safe chunking.</text>
     </g>
-  </g>
 
-  <!-- ==================================================================== -->
-  <!-- ZONE VI: QUIET COLOPHON (y = 2320..2390)                             -->
-  <!-- ==================================================================== -->
-  <g id="zone-colophon">
-    <line x1="116" y1="2312" x2="1084" y2="2312" stroke="#E2E4E3" stroke-width="0.7" stroke-opacity="0.20"/>
-    <text x="116"  y="2356" class="mono" font-size="9.6" letter-spacing="2.8" fill="#E2E4E3" fill-opacity="0.48">MARWAN IBRAHIM</text>
-    <text x="600"  y="2356" class="roman" font-size="11" letter-spacing="4.6" fill="#E2E4E3" fill-opacity="0.48" text-anchor="middle">STRUCTURA · FLUXUS · PERENNITAS</text>
-    <text x="1084" y="2356" class="mono" font-size="9.6" letter-spacing="2.4" fill="#E2E4E3" fill-opacity="0.48" text-anchor="end">CAIRO  ·  MMXXVI</text>
+    <g transform="translate(790, 3862)">
+      <text x="0" y="0" class="mono" font-size="12" letter-spacing="2" fill="#D5DDDD">BUILT FOR PRODUCTION</text>
+      <text x="0" y="26" class="sans" font-size="13.5" fill="#98A09E">Modular, documented &amp; observable systems.</text>
+    </g>
+
+    <line x1="80" y1="3934" x2="1120" y2="3934" stroke="#2B2F34" stroke-width="1"/>
+
+    <text x="80"   y="3990" class="mono" font-size="12.5" letter-spacing="2.4" fill="#8E9593">MARWAN IBRAHIM</text>
+    <text x="600"  y="3990" class="roman" font-size="14" letter-spacing="3.6" fill="#8E9593" text-anchor="middle">DATA ENGINEERING  ·  CLOUD  ·  DATAOPS</text>
+    <text x="1120" y="3990" class="mono" font-size="12.5" letter-spacing="2.2" fill="#8E9593" text-anchor="end">CAIRO, EGYPT</text>
   </g>
 </svg>

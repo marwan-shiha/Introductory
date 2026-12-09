@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 50" width="392" height="50" role="img" aria-label="EMAIL DISPATCH">
-  <rect x="0" y="0" width="392" height="50" fill="#37393B"/>
-  <rect x="6" y="6" width="380" height="38" fill="none" stroke="#E2E4E3" stroke-width="0.7" stroke-opacity="0.28"/>
-  <text x="24" y="29" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="9.2" letter-spacing="2.0" fill="#E2E4E3" fill-opacity="0.50">03</text>
-  <text x="60" y="29" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="9.8" letter-spacing="1.8" fill="#E2E4E3">EMAIL DISPATCH</text>
-  <text x="368" y="29" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="10" fill="#E2E4E3" fill-opacity="0.72" text-anchor="end">↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 72" width="392" height="72" role="img" aria-label="DIRECT EMAIL">
+  <rect x="1" y="1" width="390" height="70" rx="5" fill="#1D2023" stroke="#2D3136" stroke-width="1"/>
+  <text x="24" y="31" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" letter-spacing="1.8" fill="#8E9593">03</text>
+  <text x="56" y="31" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="13" letter-spacing="1.4" fill="#F0F2F1">DIRECT EMAIL</text>
+  <text x="56" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#959D9B">marwan.ibrahim.ali.shiha@gmail.com</text>
+  <text x="366" y="42" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="15" fill="#B8BFBD" text-anchor="end">↗</text>
 </svg>
